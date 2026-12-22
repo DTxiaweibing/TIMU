@@ -285,6 +285,37 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('is-open')) close(); });
   }
 
+  /* ---------- 复制合并命令 ---------- */
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok ? Promise.resolve() : Promise.reject(new Error('copy failed'));
+  }
+
+  function initCopy() {
+    $$('[data-copy]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var original = btn.textContent;
+        copyText(btn.getAttribute('data-copy')).then(function () {
+          btn.textContent = '已复制 ✓';
+        }, function () {
+          btn.textContent = '请手动复制';
+        }).then(function () {
+          window.setTimeout(function () { btn.textContent = original; }, 1800);
+        });
+      });
+    });
+  }
+
   function init() {
     initTheme();
     initMobileNav();
@@ -293,6 +324,7 @@
     initHero();
     initToTop();
     initLightbox();
+    initCopy();
     var yearEl = $('#year');
     if (yearEl) yearEl.textContent = String(new Date().getFullYear());
   }

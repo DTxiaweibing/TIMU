@@ -206,6 +206,27 @@
 .dl-link svg { width: 15px; height: 15px; color: var(--primary-dark); flex-shrink: 0; }
 .dl-link small { display: block; font-weight: 400; font-size: 11.5px; color: var(--muted); }
 .dl-link.is-disabled { opacity: 0.6; pointer-events: none; }
+.split-box {
+  margin-top: 12px; padding: 14px 16px; border-radius: 12px;
+  border: 1px dashed var(--primary-line); background: var(--primary-soft);
+}
+.split-head b { font-size: 14.5px; color: var(--primary-dark); }
+.split-head p { font-size: 12.5px; color: var(--text-2); margin: 4px 0 10px; }
+.split-parts { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.split-parts .btn-soft { background: var(--surface); }
+.split-steps { margin: 0 0 10px; padding-left: 18px; list-style: decimal; }
+.split-steps li { font-size: 12.5px; color: var(--text-2); margin-bottom: 3px; }
+.split-cmd { display: flex; align-items: stretch; gap: 8px; flex-wrap: wrap; }
+.split-cmd code {
+  flex: 1 1 260px; min-width: 0; padding: 8px 10px; border-radius: 8px; font-size: 12px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  word-break: break-all; user-select: all; font-family: Consolas, "Courier New", monospace;
+}
+.copy-btn {
+  padding: 0 12px; border-radius: 8px; border: 1px solid var(--primary); background: var(--primary);
+  color: #fff; font-size: 12.5px; font-weight: 700; white-space: nowrap;
+}
+.copy-btn:hover { background: var(--primary-dark); }
 .repo-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--text-2); }
 .repo-link:hover { color: var(--primary-dark); }
 .repo-link svg { width: 16px; height: 16px; }
