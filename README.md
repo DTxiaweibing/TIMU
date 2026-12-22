@@ -1,48 +1,53 @@
-# 🦐 养虾助手 (Shrimp Farming Assistant)
+# 老夏软件站（TIMU 仓库 · GitHub Pages）
 
-> 专为养虾人打造的 **三合一离线工具箱**，集拌料计算、棚数查料、技术刷题于一体，让养殖管理更高效、更精准。
+> 线上地址：https://dtxiaweibing.github.io/TIMU/
 
-![Platform](https://img.shields.io/badge/Platform-Android-green.svg)
-![Min Android](https://img.shields.io/badge/Min%20Android-4.1%2B-blue.svg)
-![Language](https://img.shields.io/badge/Language-Java-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
+本仓库的 GitHub Pages 现在托管 **老夏软件站**（夏卫兵的个人软件展示与下载站）：首页、7 个应用详情页、关于与下载帮助页、404。
 
----
+站点是纯静态 HTML/CSS/JS，源码与内容真源在本地 `D:\想法\laoxia-software`（改文案/截图后运行 `pwsh tools/deploy-timu.ps1` 同步到本仓库再提交推送）。
 
-## 📱 核心功能
+## 目录说明
 
-本应用包含两大核心模块，覆盖养殖生产全流程，**全程无需网络**，数据本地存储。
+### 站点文件（由 `laoxia-software` 构建生成，不要手改）
 
-### 1. 📝 任意棚数查料表
-专门为养虾场设计的吃料登记工具。
-- 时间输入 **不用输冒号**，直接输数字自动格式化
-- 登记吃完时间时，**输入任意字符自动变成对号**，并自动算出吃料用时
-- 支持"去拌料"标记、异常棚号跳过计算
-- 颜色区分状态，一目了然，适合大规模养殖管理
+```
+index.html  about.html  404.html  sitemap.xml  robots.txt  .nojekyll
+apps/*.html            7 个应用详情页
+assets/                CSS / JS / 图标 / 截图 / favicon
+```
 
+### App 线上数据（必须保留，不要删！）
 
-### 2. 🧮 养虾拌料计算器
-告别纸笔计算器，全表自动计算，操作简单直观。
-- 多规格自动计算：发酵料、粉料、0.3料、0.5料、1.0料、加水量
-- 可自定义加水比例（10%–40%）
-- 棚数超出预设时，自动 **红边框 + 黄背景** 醒目提醒
-- 支持多棚批量计算、列固定、隐藏等高级表格操作
+「小棚养虾」App 运行时从本仓库 Pages / raw 读取这些文件：
 
----
+| 文件 / 目录 | 用途 |
+|---|---|
+| `banner.json`、`banners/` | App 首页轮播图配置与图片（`banner-update.yml` 自动更新 MD5） |
+| `promo/event1~4.html`、`promo/reset-password.html` | 轮播图跳转活动页、重置密码页 |
+| `knowledge_base.db`、`knowledge_base_version.json` | App 本地知识库更新（`build_knowledge_base.yml` 自动构建） |
+| `update.json`、`12345.cfg` | App 版本更新检查 |
+| `ai_key.txt`、`qweather_key.txt` | 智能问答 / 天气接口配置（App 从 Pages 读取） |
+| `price.json`、`price.xlsx`、`update_price.py` | 行情数据（`generate-json.yml` 自动生成 price.json） |
+| `kb_source/`、`adapter/`、`merged_model/` | 知识库构建源码与模型（训练/合并用） |
+| `对虾养殖考题_最终版.txt`、`国考题库.txt`、`小初高必知文史典故常识.txt` | 题库源文件 |
+| `privacy.html.html`、`reset-password.html` | 历史页面（保留兼容旧链接） |
+| `.github/workflows/banner-update.yml`、`build_knowledge_base.yml`、`generate-json.yml`、`merge_lora.yml` | GitHub Actions 自动任务 |
 
-## 🖼️ 应用演示
+> 已移除旧版「养虾助手」落地页专用的 `详细介绍.html`、`images/`、`icons/`、`download/`、`service-worker.js`、`manifest.json` 以及 `update-to-download.yml` 工作流。
 
-![养虾助手操作演示](https://raw.githubusercontent.com/DTxiaweibing/TIMU/main/images/app-showcase.gif)
+## 更新站点流程
 
----
+```powershell
+# 1. 在源码目录改内容 / 补截图
+cd D:\想法\laoxia-software
+#   编辑 data/apps.mjs，截图放 D:\想法\site-assets 后 python tools/sync-shots.py
 
-## 🚀 运行环境
-- 最低支持：**Android 4.1 及以上**
-- 开发工具：AIDE / Android Studio
-- 纯本地运行，不需要联网
+# 2. 构建 + 自检 + 同步到本仓库
+pwsh tools/deploy-timu.ps1
 
-## 🌐 官方网站
-https://dtxiaweibing.github.io/TIMU/
-
-## 📄 许可证
-MIT License
+# 3. 在本仓库提交并推送，等 1–2 分钟 Pages 自动发布
+cd D:\TIMU
+git add -A
+git commit -m "站点更新"
+git push origin main
+```

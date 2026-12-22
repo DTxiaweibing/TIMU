@@ -1,414 +1,359 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="garden">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>养虾助手 — 小棚对虾养殖管理工具</title>
-<meta name="description" content="养虾助手：投喂记录、巡塘查料、拌料计算、水质检测、数据分析，小棚对虾养殖的全流程管理工具，完全离线可用。">
-<meta name="theme-color" content="oklch(95.5% 0.022 92)">
-<link rel="icon" href="icons/icon-192.png">
-<style>
-/* Hallmark · genre: editorial · macrostructure: workbench · theme: garden · enrichment: none · nav: N1a · footer: Ft2 */
-/* Hallmark · pre-emit critique: P5 H4 E5 S5 R5 V5 */
-/* ============================================================
-   Tokens · Garden — 植物志 · 种子目录美学
-   燕麦纸底 · 植物墨绿正文 · 活叶绿强调 + 陶土点缀
-   ============================================================ */
-@import url("https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap");
-
-:root {
-  --color-paper:       oklch(95.5% 0.022 92);
-  --color-paper-2:     oklch(92.5% 0.026 92);
-  --color-paper-3:     oklch(88.5% 0.030 90);
-  --color-rule:        oklch(83%   0.028 115);
-  --color-rule-2:      oklch(62%   0.045 132);
-  --color-muted:       oklch(48%   0.040 138);
-  --color-neutral:     oklch(40%   0.045 142);
-  --color-ink-2:       oklch(33%   0.050 150);
-  --color-ink:         oklch(24%   0.052 152);
-  --color-accent:      oklch(47%   0.13  140);
-  --color-accent-2:    oklch(54%   0.14  46);
-  --color-accent-ink:  oklch(96%   0.02  92);
-  --color-focus:       oklch(47%   0.13  140);
-  --tint-moss:         oklch(47%   0.13  140 / 0.10);
-  --tint-clay:         oklch(54%   0.14  46 / 0.10);
-
-  --font-display: "Young Serif", "Songti SC", "Noto Serif SC", "SimSun", ui-serif, Georgia, serif;
-  --font-body:    "Hanken Grotesk", "PingFang SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
-  --font-label:   "Geist Mono", "JetBrains Mono", ui-monospace, monospace;
-
-  --display-weight: 400;
-  --text-xs:   0.75rem;
-  --text-sm:   0.875rem;
-  --text-base: 1rem;
-  --text-md:   1.125rem;
-  --text-lg:   1.375rem;
-  --text-xl:   1.75rem;
-  --text-2xl:  2.25rem;
-  --text-display:   clamp(2.1rem, 4.5vw + 1rem, 3.75rem);
-  --text-display-s: clamp(1.6rem, 2.6vw + 1rem, 2.4rem);
-
-  --lh-tight:   1.12;
-  --lh-snug:    1.25;
-  --lh-normal:  1.5;
-  --lh-relaxed: 1.7;
-
-  --tracking-display: -0.006em;
-  --tracking-tight:   -0.004em;
-  --tracking-label:   0.14em;
-
-  --space-3xs: 0.125rem;
-  --space-2xs: 0.25rem;
-  --space-xs:  0.5rem;
-  --space-sm:  0.75rem;
-  --space-md:  1rem;
-  --space-lg:  1.5rem;
-  --space-xl:  2.5rem;
-  --space-2xl: 4rem;
-  --space-3xl: 6rem;
-  --space-4xl: 8rem;
-
-  --section-gap: 6rem;
-  --page-max:      72rem;
-  --page-gutter:   clamp(1.25rem, 4vw, 3rem);
-  --measure:       58ch;
-  --rule-hair:     0.5px;
-  --rule-fine:     1px;
-
-  --radius-card: 0;
-  --radius-pill: 0;
-  --radius-input: 0;
-  --rule-card: 1px;
-  --shadow-card: 0 14px 34px -20px oklch(24% 0.05 150 / 0.22),
-                 0 1px 2px oklch(24% 0.05 150 / 0.08);
-
-  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
-  --dur-short: 220ms;
-}
-
-/* ============================================================
-   Reset & base
-   ============================================================ */
-*, *::before, *::after { box-sizing: border-box; }
-html { background: var(--color-paper); color: var(--color-ink); overflow-x: clip; }
-body {
-  margin: 0;
-  font-family: var(--font-body);
-  font-size: var(--text-base);
-  line-height: var(--lh-relaxed);
-  letter-spacing: var(--tracking-normal);
-  -webkit-font-smoothing: antialiased;
-  min-height: 100dvh;
-  padding-inline: max(var(--page-gutter), env(safe-area-inset-left));
-  padding-block-end: env(safe-area-inset-bottom);
-  overflow-x: clip;
-}
-h1, h2, h3, h4 { font-family: var(--font-display); font-weight: var(--display-weight); line-height: var(--lh-tight); letter-spacing: var(--tracking-display); color: var(--color-ink); margin: 0; overflow-wrap: anywhere; min-width: 0; }
-h1 { font-size: var(--text-display); }
-h2 { font-size: var(--text-display-s); }
-p  { margin: 0; max-width: var(--measure); }
-a  { color: inherit; text-decoration: none; }
-img, picture, svg, video { display: block; max-width: 100%; height: auto; }
-ul, ol { margin: 0; padding: 0; list-style: none; }
-:focus { outline: none; }
-:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; border-radius: 2px; }
-::selection { background: var(--color-accent); color: var(--color-paper); }
-
-.container { max-width: var(--page-max); margin-inline: auto; width: 100%; }
-.muted { color: var(--color-muted); }
-.tnum  { font-variant-numeric: tabular-nums; }
-.label {
-  font-family: var(--font-label);
-  font-size: var(--text-xs);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-  color: var(--color-muted);
-}
-.rule { border: 0; border-top: var(--rule-hair) solid var(--color-rule); margin: 0; }
-
-/* ============================================================
-   Nav · N1a wordmark + 2 links
-   ============================================================ */
-.nav-min {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-md);
-  padding-block: var(--space-lg);
-  border-block-end: var(--rule-fine) solid var(--color-rule);
-}
-.nav-min .wordmark {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  letter-spacing: var(--tracking-display);
-  color: var(--color-ink);
-}
-.nav-min ul { display: flex; align-items: center; gap: var(--space-lg); }
-.nav-min a { font-size: var(--text-sm); color: var(--color-ink-2); white-space: nowrap; }
-.nav-min a:hover { color: var(--color-accent); }
-.nav-min a:active { color: var(--color-ink); }
-
-/* ============================================================
-   Hero · H2 split diptych
-   ============================================================ */
-.hero {
-  display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-  gap: var(--space-2xl);
-  align-items: center;
-  padding-block: var(--space-xl) var(--space-2xl);
-}
-.hero__body .label { margin-block-end: var(--space-sm); }
-.hero__body h1 { margin-block-end: var(--space-md); }
-.hero__body .lede { color: var(--color-ink-2); margin-block-end: var(--space-xl); }
-.hero__actions { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-md); }
-.hero__media { display: flex; justify-content: center; }
-
-/* CTA buttons */
-.cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5em;
-  min-height: 48px;
-  padding: var(--space-sm) var(--space-lg);
-  font-family: var(--font-body);
-  font-size: var(--text-base);
-  font-weight: 600;
-  line-height: 1;
-  white-space: nowrap;
-  border: var(--rule-fine) solid var(--color-accent);
-  cursor: pointer;
-  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
-}
-.cta--solid { background: var(--color-accent); color: var(--color-accent-ink); }
-.cta--solid:hover { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
-.cta--solid:active { background: var(--color-ink-2); border-color: var(--color-ink-2); color: var(--color-paper); }
-.cta--outline { background: transparent; color: var(--color-ink); border-color: var(--color-rule-2); }
-.cta--outline:hover { border-color: var(--color-ink); color: var(--color-ink); }
-.cta--outline:active { border-color: var(--color-accent); color: var(--color-accent); }
-
-/* GIF frame */
-.demo-frame {
-  width: min(260px, 70vw);
-  background: var(--color-paper-2);
-  border: var(--rule-fine) solid var(--color-rule);
-  padding: var(--space-sm);
-  box-shadow: var(--shadow-card);
-}
-.demo-frame img { width: 100%; height: auto; }
-.demo-frame figcaption {
-  font-family: var(--font-label);
-  font-size: var(--text-xs);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-  color: var(--color-muted);
-  text-align: center;
-  padding-block-start: var(--space-sm);
-}
-
-/* ============================================================
-   Feature ledger · 两列清单，hairline 分隔
-   ============================================================ */
-.ledger { padding-block: var(--space-3xl); }
-.ledger__head { max-width: 40rem; margin-block-end: var(--space-2xl); }
-.ledger__head h2 { margin-block-end: var(--space-sm); }
-.ledger__head p { color: var(--color-ink-2); }
-.ledger__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-block-start: var(--rule-fine) solid var(--color-rule); }
-.ledger__item {
-  padding: var(--space-lg) var(--space-lg) var(--space-lg) 0;
-  border-block-end: var(--rule-hair) solid var(--color-rule);
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-2xs);
-}
-.ledger__item:nth-child(2n) { border-inline-start: var(--rule-hair) solid var(--color-rule); padding-inline-start: var(--space-lg); }
-.ledger__item .no { font-family: var(--font-label); font-size: var(--text-xs); letter-spacing: var(--tracking-label); color: var(--color-accent-2); }
-.ledger__item h3 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 600; letter-spacing: var(--tracking-tight); }
-.ledger__item p { font-size: var(--text-sm); color: var(--color-ink-2); line-height: var(--lh-normal); }
-
-/* ============================================================
-   Download · F3 规格表 + 按钮
-   ============================================================ */
-.download { padding-block: var(--space-3xl) var(--space-4xl); }
-.download__inner {
-  background: var(--color-paper-2);
-  border: var(--rule-fine) solid var(--color-rule);
-  padding: var(--space-2xl) clamp(var(--space-lg), 4vw, var(--space-2xl));
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  gap: var(--space-2xl);
-  align-items: center;
-}
-.download__intro h2 { margin-block-end: var(--space-md); }
-.download__intro p { color: var(--color-ink-2); margin-block-end: var(--space-lg); }
-.spec-sheet { width: 100%; border-collapse: collapse; table-layout: fixed; }
-.spec-sheet tr { border-block-end: var(--rule-hair) solid var(--color-rule); }
-.spec-sheet th {
-  font-family: var(--font-label);
-  font-size: var(--text-xs);
-  font-weight: 500;
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-  color: var(--color-muted);
-  text-align: start;
-  padding-block: var(--space-sm);
-  padding-inline-end: var(--space-md);
-  vertical-align: top;
-  white-space: nowrap;
-}
-.spec-sheet td {
-  font-family: var(--font-label);
-  font-size: var(--text-xs);
-  color: var(--color-ink-2);
-  padding-block: var(--space-sm);
-  text-align: end;
-  overflow-wrap: anywhere;
-}
-.spec-sheet tr:last-child { border-block-end: 0; }
-
-/* ============================================================
-   Footer · Ft2 单行
-   ============================================================ */
-.foot-line {
-  border-block-start: var(--rule-fine) solid var(--color-rule);
-  padding-block: var(--space-lg);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-md);
-  flex-wrap: wrap;
-}
-.foot-line p { font-family: var(--font-label); font-size: var(--text-xs); color: var(--color-muted); letter-spacing: 0.02em; }
-.foot-line ul { display: flex; align-items: center; gap: var(--space-lg); }
-.foot-line a { font-family: var(--font-label); font-size: var(--text-xs); color: var(--color-ink-2); white-space: nowrap; }
-.foot-line a:hover { color: var(--color-accent); }
-.foot-line a:active { color: var(--color-ink); }
-
-/* ============================================================
-   Responsive
-   ============================================================ */
-@media (max-width: 48rem) {
-  .hero {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-xl);
-    padding-block: var(--space-xl) var(--space-3xl);
-  }
-  .hero__media { order: -1; }
-  .ledger__list { grid-template-columns: minmax(0, 1fr); }
-  .ledger__item:nth-child(2n) { border-inline-start: 0; padding-inline-start: 0; }
-  .download__inner { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
-}
-@media (max-width: 28rem) {
-  .nav-min ul { gap: var(--space-md); }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老夏软件站 - 自己做的实用软件，免费下载</title>
+<meta name="description" content="老夏软件站是夏卫兵的个人软件站，收录自己开发的小棚养虾、秒算虾料、Edge TTS、FloatSnap、存单管家等实用 App，免费下载，持续更新。">
+<meta name="keywords" content="老夏软件站,小棚养虾,秒算虾料,Edge TTS,FloatSnap,存单管家,鲜花与牛粪,养虾软件,安卓应用,Windows软件">
+<meta name="author" content="夏卫兵">
+<meta name="theme-color" content="#16b597">
+<link rel="canonical" href="https://dtxiaweibing.github.io/TIMU/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="老夏软件站">
+<meta property="og:title" content="老夏软件站 - 自己做的实用软件，免费下载">
+<meta property="og:description" content="老夏软件站是夏卫兵的个人软件站，收录自己开发的小棚养虾、秒算虾料、Edge TTS、FloatSnap、存单管家等实用 App，免费下载，持续更新。">
+<meta property="og:url" content="https://dtxiaweibing.github.io/TIMU/">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
 </head>
-<body>
-
-<nav class="nav-min container" aria-label="主导航">
-  <a class="wordmark" href="index.html">养虾助手</a>
-  <ul>
-    <li><a href="详细介绍.html">功能介绍</a></li>
-    <li><a href="https://github.com/DTxiaweibing/TIMU" target="_blank" rel="noopener">GitHub</a></li>
-  </ul>
-</nav>
-
-<main>
-  <!-- Hero -->
-  <section class="hero container">
-    <div class="hero__body">
-      <p class="label">小棚对虾 · 养殖管理工具</p>
-      <h1>棚里的事，记在 App 里。</h1>
-      <p class="lede">投喂记录、巡塘查料、拌料计算、水质检测、数据分析——从小棚到出虾，一本随身账。完全离线，数据留在本机。</p>
-      <div class="hero__actions">
-        <a class="cta cta--solid" href="https://gh-proxy.com/https://github.com/DTxiaweibing/TIMU/releases/latest/download/shrimpfarm.apk" download>下载 APK · 1.5.7</a>
-        <a class="cta cta--outline" href="详细介绍.html">功能介绍 →</a>
+<body data-base="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="老夏软件站 首页">
+      <span class="brand-mark" aria-hidden="true">夏</span>
+      <span><span class="brand-name">老夏软件站</span><span class="brand-sub">自己做的实用软件</span></span>
+    </a>
+    <nav class="main-nav" aria-label="主导航"><a class="is-active" href="index.html">首页</a><a href="index.html#apps">全部应用</a><a href="index.html?cat=farm#apps">养虾工具</a><a href="index.html?cat=media#apps">影音工具</a><a href="apps/floatsnap.html">Windows 应用</a><a href="about.html">关于本站</a></nav>
+    <div class="header-tools">
+      <button class="icon-btn" type="button" data-search-open aria-label="搜索应用"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换亮暗模式"><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="打开菜单" aria-expanded="false" aria-controls="mobileNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="nav-backdrop" id="navBackdrop"></div>
+<nav class="mobile-nav" id="mobileNav" aria-label="移动端导航"><a class="is-active" href="index.html">首页</a><a href="index.html#apps">全部应用</a><a href="index.html?cat=farm#apps">养虾工具</a><a href="index.html?cat=media#apps">影音工具</a><a href="apps/floatsnap.html">Windows 应用</a><a href="about.html">关于本站</a></nav>
+<main id="main" class="container">
+<h1 class="home-head">老夏软件站 - 自己做的实用软件，免费下载<small>已收录 7 款应用，持续更新</small></h1>
+<section class="hero" id="hero" aria-label="主推应用轮播" tabindex="-1">
+    <div class="hero-viewport"><div class="hero-track"><div class="hero-slide" role="group" aria-roledescription="slide" aria-label="小棚养虾" style="--a1:#0f9d76;--a2:#16b597">
+    <div class="hero-copy">
+      <span class="hero-kicker">主推 · 养虾工具</span>
+      <h2 class="hero-title">小棚养虾<small>ShrimpFarm</small></h2>
+      <p class="hero-desc">从做水、放苗到投喂、水质、巡塘、拌料和数据分析，一个小棚养虾的全程记录与提醒工具；内置本地知识库问答、水质调控看板和海水密度计算器。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="apps/shrimpfarm.html">查看详情</a>
+        <a class="btn btn-ghost" href="https://gh-proxy.com/https://github.com/DTxiaweibing/shrimpfarm/releases/latest/download/app-release.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg><span>立即下载</span></a>
       </div>
     </div>
-    <figure class="demo-frame hero__media">
-      <img src="images/app-showcase.gif" alt="养虾助手操作演示" width="540" height="1100" fetchpriority="high">
-      <figcaption>演示 · App 实拍</figcaption>
-    </figure>
-  </section>
-
-  <hr class="rule container">
-
-  <!-- Feature ledger -->
-  <section class="ledger container" aria-labelledby="ledger-title">
-    <div class="ledger__head">
-      <h2 id="ledger-title">从放苗到出虾，一个 App 管到底</h2>
-      <p>六个模块覆盖养殖生产的主线，不必再在纸笔、计算器、本子之间来回倒腾。</p>
+    <div class="hero-art" aria-hidden="true">
+      <span class="hero-chip c1">每日四餐投喂记录与提醒</span>
+      <div class="hero-icon"><img src="assets/img/icons/shrimpfarm.png" alt="" width="150" height="150"></div>
+      <span class="hero-chip c2">pH / 氨氮 / 亚硝酸盐等水质检测</span>
     </div>
-    <ul class="ledger__list">
-      <li class="ledger__item">
-        <span class="no">01</span>
-        <h3>投喂记录</h3>
-        <p>每日早、中、晚、夜宵四餐投喂量，连同动保使用一起记，支持分页加载与快速录入。</p>
-      </li>
-      <li class="ledger__item">
-        <span class="no">02</span>
-        <h3>巡塘查料</h3>
-        <p>输入棚数与喂料时间，自动生成查料表；吃料超时的棚一眼标红，正常、异常、已排除分色区分。</p>
-      </li>
-      <li class="ledger__item">
-        <span class="no">03</span>
-        <h3>拌料计算</h3>
-        <p>发酵料、粉料、0.3–1.0 料多规格自动计算，加水比例 10%–40% 可调，棚数超预设自动醒目提醒。</p>
-      </li>
-      <li class="ledger__item">
-        <span class="no">04</span>
-        <h3>水质检测</h3>
-        <p>弧菌、盐度、氨氮、亚硝酸盐、pH、溶解氧、水温、余氯、硫化氢、ORP 等十一项指标逐日记录。</p>
-      </li>
-      <li class="ledger__item">
-        <span class="no">05</span>
-        <h3>数据分析</h3>
-        <p>投喂量、吃料用时、水质三大维度趋势图，柱状图与折线图切换，支持 7 / 15 / 30 天筛选。</p>
-      </li>
-      <li class="ledger__item">
-        <span class="no">06</span>
-        <h3>计划任务</h3>
-        <p>自定义周期性任务——改底、消毒，后台自动生成到期提醒，日间晚间分别提醒，不落一项。</p>
-      </li>
-    </ul>
-  </section>
-
-  <!-- Download -->
-  <section class="download container" aria-labelledby="download-title">
-    <div class="download__inner">
-      <div class="download__intro">
-        <p class="label">Android · 免费 · 无广告</p>
-        <h2 id="download-title">下载养虾助手</h2>
-        <p>安装包约 246 MB。下载后如提示未知来源，请在系统设置中允许本次安装。</p>
-        <a class="cta cta--solid" href="https://gh-proxy.com/https://github.com/DTxiaweibing/TIMU/releases/latest/download/shrimpfarm.apk" download>下载 APK · 1.5.7</a>
+  </div><div class="hero-slide" role="group" aria-roledescription="slide" aria-label="秒算虾料" style="--a1:#0e9f6e;--a2:#16b597">
+    <div class="hero-copy">
+      <span class="hero-kicker">主推 · 养虾工具</span>
+      <h2 class="hero-title">秒算虾料<small>MixCalc</small></h2>
+      <p class="hero-desc">一条记录 = 一个棚号 + 棚数 + 各料号袋数，在一张 11 列的表格里直接算出平均、发酵料、粉料、水比和称料，不用另拿计算器。不申请任何权限，不联网。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="apps/mixcalc.html">查看详情</a>
+        <a class="btn btn-ghost" href="https://gitee.com/xia-guard/mixcalc-lab/releases/download/v0.3.7/MixCalc-0.3.7-release.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg><span>立即下载</span></a>
       </div>
-      <table class="spec-sheet tnum">
-        <tr><th scope="row">版本</th><td>1.5.7</td></tr>
-        <tr><th scope="row">文件</th><td>shrimpfarm.apk</td></tr>
-        <tr><th scope="row">大小</th><td>257,647,997 B</td></tr>
-        <tr><th scope="row">MD5</th><td>4C86E001B02DF90B18E684900AF42285</td></tr>
-        <tr><th scope="row">SHA-256</th><td>D77D175F5B09AE2E485BD0D77F17190EB3AD452B055640E2BE854E6492C6F617</td></tr>
-      </table>
     </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="hero-chip c1">11 列一张表，自动算平均 / 发酵料 / 粉料 / 水 / 称料</span>
+      <div class="hero-icon"><img src="assets/img/icons/mixcalc.png" alt="" width="150" height="150"></div>
+      <span class="hero-chip c2">棚号区间自动拆：1-40、1、40 都能写</span>
+    </div>
+  </div><div class="hero-slide" role="group" aria-roledescription="slide" aria-label="Edge TTS" style="--a1:#2563eb;--a2:#38bdf8">
+    <div class="hero-copy">
+      <span class="hero-kicker">主推 · 影音工具</span>
+      <h2 class="hero-title">Edge TTS<small>Edge TTS</small></h2>
+      <p class="hero-desc">输入或导入文本，用微软 Edge 在线语音合成，逐段合成后合并成一个 MP3；支持朗读跟随、高亮当前句、封面转盘、歌曲信息和音频库。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="apps/edge-tts.html">查看详情</a>
+        <a class="btn btn-ghost" href="https://gh-proxy.com/https://github.com/DTxiaweibing/EdgeTTS-App/releases/latest/download/EdgeTTS-v1.3.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg><span>立即下载</span></a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="hero-chip c1">318 个在线音色，29 个常用音色置顶</span>
+      <div class="hero-icon"><img src="assets/img/icons/edge-tts.png" alt="" width="150" height="150"></div>
+      <span class="hero-chip c2">长文本自动分段合成，合并成一个 MP3</span>
+    </div>
+  </div><div class="hero-slide" role="group" aria-roledescription="slide" aria-label="FloatSnap" style="--a1:#16a34a;--a2:#4ade80">
+    <div class="hero-copy">
+      <span class="hero-kicker">主推 · 效率工具</span>
+      <h2 class="hero-title">FloatSnap<small>FloatSnap</small></h2>
+      <p class="hero-desc">点击桌面右上角的半透明悬浮按钮，立即把整个屏幕截图，保存到「图片\FloatSnap」并复制到剪贴板；可拖到任意位置，点击不抢焦点。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="apps/floatsnap.html">查看详情</a>
+        <a class="btn btn-ghost" href="https://gitee.com/xia-guard/FloatSnap/releases/download/v1.0.5/FloatSnap_Setup_x64.msi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg><span>立即下载</span></a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="hero-chip c1">单击悬浮按钮 = 全屏截图 + 复制到剪贴板</span>
+      <div class="hero-icon"><img src="assets/img/icons/floatsnap.png" alt="" width="150" height="150"></div>
+      <span class="hero-chip c2">按钮可拖到任意位置，下次启动还在原位</span>
+    </div>
+  </div></div></div>
+    <button class="hero-nav hero-prev" type="button" aria-label="上一张"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+    <button class="hero-nav hero-next" type="button" aria-label="下一张"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+    <div class="hero-dots" role="tablist" aria-label="轮播指示"></div>
   </section>
+<div class="layout-2col" id="apps">
+  <div class="layout-main">
+    <div class="filter-bar panel" role="group" aria-label="按分类筛选应用">
+    <button class="filter-chip is-active" type="button" data-filter="all">全部应用</button><button class="filter-chip" type="button" data-filter="farm">养虾工具</button><button class="filter-chip" type="button" data-filter="media">影音工具</button><button class="filter-chip" type="button" data-filter="utility">效率工具</button><button class="filter-chip" type="button" data-filter="life">生活工具</button><button class="filter-chip" type="button" data-filter="game">小游戏</button><span class="filter-count" id="filterCount">共 7 款应用</span>
+  </div>
+    <div class="post-list" id="appList"><article class="post-card" data-cat="farm" data-search="小棚养虾 ShrimpFarm 小棚对虾养殖全流程管理助手 从做水、放苗到投喂、水质、巡塘、拌料和数据分析，一个小棚养虾的全程记录与提醒工具；内置本地知识库问答、水质调控看板和海水密度计算器。 养虾工具 养虾 养殖管理 投喂记录 水质检测 数据分析 离线知识库 Android 9 及以上 1.5.9">
+    <a class="post-thumb" href="apps/shrimpfarm.html" style="--a1:#0f9d76;--a2:#16b597" aria-label="小棚养虾 详情">
+      <img src="assets/img/icons/shrimpfarm.png" alt="小棚养虾 图标" width="76" height="76" loading="lazy">
+      <span class="pin">主推</span>
+    </a>
+    <div class="post-body">
+      <h2 class="post-title"><a href="apps/shrimpfarm.html">小棚养虾<small>ShrimpFarm</small></a></h2>
+      <p class="post-excerpt">从做水、放苗到投喂、水质、巡塘、拌料和数据分析，一个小棚养虾的全程记录与提醒工具；内置本地知识库问答、水质调控看板和海水密度计算器。</p>
+      <div class="post-meta">
+        <span class="tag tag-green">养虾工具</span>
+        <span class="meta-platform">Android 9+</span>
+        <span>v1.5.9</span>
+        <span>2026-12-22</span>
+        <span class="meta-spacer"></span>
+        <a class="post-more" href="apps/shrimpfarm.html">查看详情 →</a>
+      </div>
+    </div>
+  </article><article class="post-card" data-cat="farm" data-search="秒算虾料 MixCalc 养虾拌料计量用的表格计算器 一条记录 = 一个棚号 + 棚数 + 各料号袋数，在一张 11 列的表格里直接算出平均、发酵料、粉料、水比和称料，不用另拿计算器。不申请任何权限，不联网。 养虾工具 养虾 拌料计算 表格 离线 零权限 鸿蒙 Android 9+ / HarmonyOS 0.3.7 / 0.3.8">
+    <a class="post-thumb" href="apps/mixcalc.html" style="--a1:#0e9f6e;--a2:#16b597" aria-label="秒算虾料 详情">
+      <img src="assets/img/icons/mixcalc.png" alt="秒算虾料 图标" width="76" height="76" loading="lazy">
+      <span class="pin">主推</span>
+    </a>
+    <div class="post-body">
+      <h2 class="post-title"><a href="apps/mixcalc.html">秒算虾料<small>MixCalc</small></a></h2>
+      <p class="post-excerpt">一条记录 = 一个棚号 + 棚数 + 各料号袋数，在一张 11 列的表格里直接算出平均、发酵料、粉料、水比和称料，不用另拿计算器。不申请任何权限，不联网。</p>
+      <div class="post-meta">
+        <span class="tag tag-green">养虾工具</span>
+        <span class="meta-platform">Android 9+</span>
+        <span>v0.3.7 / 0.3.8</span>
+        <span>2026-11-17</span>
+        <span class="meta-spacer"></span>
+        <a class="post-more" href="apps/mixcalc.html">查看详情 →</a>
+      </div>
+    </div>
+  </article><article class="post-card" data-cat="media" data-search="Edge TTS Edge TTS 文字转语音朗读器，318 个在线音色 输入或导入文本，用微软 Edge 在线语音合成，逐段合成后合并成一个 MP3；支持朗读跟随、高亮当前句、封面转盘、歌曲信息和音频库。 影音工具 文字转语音 TTS 朗读 MP3 长文本 Android 9 及以上 1.3">
+    <a class="post-thumb" href="apps/edge-tts.html" style="--a1:#2563eb;--a2:#38bdf8" aria-label="Edge TTS 详情">
+      <img src="assets/img/icons/edge-tts.png" alt="Edge TTS 图标" width="76" height="76" loading="lazy">
+      <span class="pin">主推</span>
+    </a>
+    <div class="post-body">
+      <h2 class="post-title"><a href="apps/edge-tts.html">Edge TTS<small>Edge TTS</small></a></h2>
+      <p class="post-excerpt">输入或导入文本，用微软 Edge 在线语音合成，逐段合成后合并成一个 MP3；支持朗读跟随、高亮当前句、封面转盘、歌曲信息和音频库。</p>
+      <div class="post-meta">
+        <span class="tag tag-blue">影音工具</span>
+        <span class="meta-platform">Android 9+</span>
+        <span>v1.3</span>
+        <span>2026-12-18</span>
+        <span class="meta-spacer"></span>
+        <a class="post-more" href="apps/edge-tts.html">查看详情 →</a>
+      </div>
+    </div>
+  </article><article class="post-card" data-cat="utility" data-search="FloatSnap FloatSnap Windows 一键全屏截图悬浮按钮 点击桌面右上角的半透明悬浮按钮，立即把整个屏幕截图，保存到「图片\FloatSnap」并复制到剪贴板；可拖到任意位置，点击不抢焦点。 效率工具 Windows 截图 悬浮按钮 效率工具 免安装 Windows 10 / 11 · x64 / ARM64 1.0.5">
+    <a class="post-thumb" href="apps/floatsnap.html" style="--a1:#16a34a;--a2:#4ade80" aria-label="FloatSnap 详情">
+      <img src="assets/img/icons/floatsnap.png" alt="FloatSnap 图标" width="76" height="76" loading="lazy">
+      <span class="pin">主推</span>
+    </a>
+    <div class="post-body">
+      <h2 class="post-title"><a href="apps/floatsnap.html">FloatSnap<small>FloatSnap</small></a></h2>
+      <p class="post-excerpt">点击桌面右上角的半透明悬浮按钮，立即把整个屏幕截图，保存到「图片\FloatSnap」并复制到剪贴板；可拖到任意位置，点击不抢焦点。</p>
+      <div class="post-meta">
+        <span class="tag tag-amber">效率工具</span>
+        <span class="meta-platform">Windows 10</span>
+        <span>v1.0.5</span>
+        <span>2026-11-14</span>
+        <span class="meta-spacer"></span>
+        <a class="post-more" href="apps/floatsnap.html">查看详情 →</a>
+      </div>
+    </div>
+  </article><article class="post-card" data-cat="life" data-search="存单管家 Savings Manager 给长辈用的本地隐私存单管理 App 拍照自动识别存单信息，AES 加密保存在手机本地；零网络权限，到期自动提醒，支持 U 盘备份与恢复，专为长辈设计的大字体高对比界面。 生活工具 存单 长辈 离线 加密 OCR 备份 Android 4.4 及以上 1.0">
+    <a class="post-thumb" href="apps/savings.html" style="--a1:#1d4ed8;--a2:#38bdf8" aria-label="存单管家 详情">
+      <img src="assets/img/icons/savings.svg" alt="存单管家 图标" width="76" height="76" loading="lazy">
+      
+    </a>
+    <div class="post-body">
+      <h2 class="post-title"><a href="apps/savings.html">存单管家<small>Savings Manager</small></a></h2>
+      <p class="post-excerpt">拍照自动识别存单信息，AES 加密保存在手机本地；零网络权限，到期自动提醒，支持 U 盘备份与恢复，专为长辈设计的大字体高对比界面。</p>
+      <div class="post-meta">
+        <span class="tag tag-slate">生活工具</span>
+        <span class="meta-platform">Android 4.4+</span>
+        <span>v1.0</span>
+        <span>2026-08-05</span>
+        <span class="meta-spacer"></span>
+        <a class="post-more" href="apps/savings.html">查看详情 →</a>
+      </div>
+    </div>
+  </article><article class="post-card" data-cat="media" data-search="虾农电台 Shrimp Radio 养虾人的随身电台：平时听歌，到点自动切直播 打开自动拉取电台歌单、边听边下；到直播时间自动切换成直播页：跑马灯预告、倒计时、暖场视频、正式直播、回放和实时聊天。 影音工具 虾农电台 音乐播放器 直播 课程回放 实时聊天 Android 6.0 及以上 1.0">
+    <a class="post-thumb" href="apps/mp3-player.html" style="--a1:#b45309;--a2:#f59e0b" aria-label="虾农电台 详情">
+      <img src="assets/img/icons/mp3-player.png" alt="虾农电台 图标" width="76" height="76" loading="lazy">
+      
+    </a>
+    <div class="post-body">
+      <h2 class="post-title"><a href="apps/mp3-player.html">虾农电台<small>Shrimp Radio</small></a></h2>
+      <p class="post-excerpt">打开自动拉取电台歌单、边听边下；到直播时间自动切换成直播页：跑马灯预告、倒计时、暖场视频、正式直播、回放和实时聊天。</p>
+      <div class="post-meta">
+        <span class="tag tag-blue">影音工具</span>
+        <span class="meta-platform">Android 6.0+</span>
+        <span>v1.0</span>
+        <span>2026-12-22</span>
+        <span class="meta-spacer"></span>
+        <a class="post-more" href="apps/mp3-player.html">查看详情 →</a>
+      </div>
+    </div>
+  </article><article class="post-card" data-cat="game" data-search="鲜花与牛粪 Flowers &amp; Cow Dung 双人实时回合制棋类小游戏 轮流从一排拿走 1 枚或任意多枚鲜花，拿空最后一朵鲜花的人获胜，被迫拿走「牛粪」的人判负。支持人机对战、游戏大厅匹配和好友私密房间。 小游戏 小游戏 棋类 对战 好友约局 排行榜 Android 1.0">
+    <a class="post-thumb" href="apps/flower.html" style="--a1:#be123c;--a2:#fb7185" aria-label="鲜花与牛粪 详情">
+      <img src="assets/img/icons/flower.png" alt="鲜花与牛粪 图标" width="76" height="76" loading="lazy">
+      
+    </a>
+    <div class="post-body">
+      <h2 class="post-title"><a href="apps/flower.html">鲜花与牛粪<small>Flowers &amp; Cow Dung</small></a></h2>
+      <p class="post-excerpt">轮流从一排拿走 1 枚或任意多枚鲜花，拿空最后一朵鲜花的人获胜，被迫拿走「牛粪」的人判负。支持人机对战、游戏大厅匹配和好友私密房间。</p>
+      <div class="post-meta">
+        <span class="tag tag-rose">小游戏</span>
+        <span class="meta-platform">Android</span>
+        <span>v1.0</span>
+        <span>2026-10-04</span>
+        <span class="meta-spacer"></span>
+        <a class="post-more" href="apps/flower.html">查看详情 →</a>
+      </div>
+    </div>
+  </article></div>
+    <div class="panel list-empty" id="listEmpty">没有找到匹配的应用，换个关键词或分类试试。</div>
+  </div>
+  <aside class="layout-side" aria-label="侧栏">
+    <div class="widget widget-notice">
+    <div class="widget-head"><span>站点公告</span></div>
+    <div class="widget-body"><p>本站软件均为个人开发并免费提供。下载请认准本站给出的 GitHub / Gitee Release 链接，遇到问题欢迎到仓库提 Issue。</p></div>
+  </div>
+    <div class="widget">
+    <div class="widget-head"><span>搜索应用</span></div>
+    <div class="widget-body">
+      <form class="side-search" id="sideSearchForm" role="search">
+        <input id="sideSearchInput" type="search" placeholder="如：养虾 / 截图 / TTS" aria-label="站内搜索应用" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+    <div class="widget">
+    <div class="widget-head"><span>热门推荐</span></div>
+    <div class="widget-body"><div class="hot-item">
+      <span class="hot-rank">1</span>
+      <img src="assets/img/icons/shrimpfarm.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/shrimpfarm.html">小棚养虾</a>
+      <time>v1.5.9</time>
+    </div><div class="hot-item">
+      <span class="hot-rank">2</span>
+      <img src="assets/img/icons/mixcalc.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/mixcalc.html">秒算虾料</a>
+      <time>v0.3.7 / 0.3.8</time>
+    </div><div class="hot-item">
+      <span class="hot-rank">3</span>
+      <img src="assets/img/icons/edge-tts.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/edge-tts.html">Edge TTS</a>
+      <time>v1.3</time>
+    </div><div class="hot-item">
+      <span class="hot-rank">4</span>
+      <img src="assets/img/icons/floatsnap.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/floatsnap.html">FloatSnap</a>
+      <time>v1.0.5</time>
+    </div><div class="hot-item">
+      <span class="hot-rank">5</span>
+      <img src="assets/img/icons/savings.svg" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/savings.html">存单管家</a>
+      <time>v1.0</time>
+    </div></div>
+  </div>
+    <div class="widget">
+    <div class="widget-head"><span>最近更新</span></div>
+    <div class="widget-body"><div class="hot-item">
+      <img src="assets/img/icons/shrimpfarm.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/shrimpfarm.html">小棚养虾</a>
+      <time>12-22</time>
+    </div><div class="hot-item">
+      <img src="assets/img/icons/mp3-player.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/mp3-player.html">虾农电台</a>
+      <time>12-22</time>
+    </div><div class="hot-item">
+      <img src="assets/img/icons/edge-tts.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/edge-tts.html">Edge TTS</a>
+      <time>12-18</time>
+    </div><div class="hot-item">
+      <img src="assets/img/icons/mixcalc.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/mixcalc.html">秒算虾料</a>
+      <time>11-17</time>
+    </div><div class="hot-item">
+      <img src="assets/img/icons/floatsnap.png" alt="" width="32" height="32" loading="lazy">
+      <a href="apps/floatsnap.html">FloatSnap</a>
+      <time>11-14</time>
+    </div></div>
+  </div>
+    <div class="widget">
+    <div class="widget-head"><span>应用分类</span></div>
+    <div class="widget-body"><div class="cat-item"><a href="index.html?cat=farm#apps">养虾工具</a><span>2</span></div><div class="cat-item"><a href="index.html?cat=media#apps">影音工具</a><span>2</span></div><div class="cat-item"><a href="index.html?cat=utility#apps">效率工具</a><span>1</span></div><div class="cat-item"><a href="index.html?cat=life#apps">生活工具</a><span>1</span></div><div class="cat-item"><a href="index.html?cat=game#apps">小游戏</a><span>1</span></div></div>
+  </div>
+    <div class="widget">
+    <div class="widget-head"><span>标签云</span></div>
+    <div class="widget-body"><div class="tag-cloud"><a href="#apps" data-tag-filter="养虾">养虾</a><a href="#apps" data-tag-filter="养殖管理">养殖管理</a><a href="#apps" data-tag-filter="投喂记录">投喂记录</a><a href="#apps" data-tag-filter="水质检测">水质检测</a><a href="#apps" data-tag-filter="数据分析">数据分析</a><a href="#apps" data-tag-filter="离线知识库">离线知识库</a><a href="#apps" data-tag-filter="拌料计算">拌料计算</a><a href="#apps" data-tag-filter="表格">表格</a><a href="#apps" data-tag-filter="离线">离线</a><a href="#apps" data-tag-filter="零权限">零权限</a><a href="#apps" data-tag-filter="鸿蒙">鸿蒙</a><a href="#apps" data-tag-filter="文字转语音">文字转语音</a><a href="#apps" data-tag-filter="TTS">TTS</a><a href="#apps" data-tag-filter="朗读">朗读</a><a href="#apps" data-tag-filter="MP3">MP3</a><a href="#apps" data-tag-filter="长文本">长文本</a><a href="#apps" data-tag-filter="Windows">Windows</a><a href="#apps" data-tag-filter="截图">截图</a></div></div>
+  </div>
+  </aside>
+</div>
 </main>
-
-<footer class="foot-line container">
-  <p>© 2026 养虾助手 · MIT 许可</p>
-  <ul>
-    <li><a href="https://github.com/DTxiaweibing/TIMU/blob/main/privacy.html.html" target="_blank" rel="noopener">隐私政策</a></li>
-    <li><a href="https://github.com/DTxiaweibing/TIMU/blob/main/promo/help.html" target="_blank" rel="noopener">使用帮助</a></li>
-    <li><a href="https://dtxiaweibing.github.io/TIMU/" target="_blank" rel="noopener">GitHub Pages</a></li>
-  </ul>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">夏</span><b>老夏软件站</b></div>
+        <p class="footer-about">老夏软件站是夏卫兵的个人软件站，收录自己开发的养虾工具、效率工具与影音应用。所有软件免费下载，持续更新。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="index.html#apps">全部应用</a></li>
+          <li><a href="about.html">关于本站</a></li>
+          <li><a href="about.html#download-help">下载帮助</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系与源码</h4>
+        <ul>
+          <li><a href="https://github.com/DTxiaweibing" target="_blank" rel="noopener">GitHub · DTxiaweibing</a></li>
+          <li><a href="https://gitee.com/xia-guard" target="_blank" rel="noopener">Gitee · xia-guard</a></li>
+          <li><a href="about.html#contact">反馈与建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> 老夏软件站 · 夏卫兵</span>
+      <span>软件均为个人开发、免费提供；下载请认准 GitHub / Gitee Release 链接</span>
+    </div>
+  </div>
 </footer>
+<div class="search-overlay" id="searchOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="搜索应用">
+  <div class="search-panel">
+    <div class="search-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg><input id="searchInput" type="search" placeholder="搜索应用、功能或平台，如：养虾 / 截图 / 鸿蒙" autocomplete="off" aria-label="搜索关键词"><button class="search-close" type="button" data-search-close>Esc</button></div>
+    <div class="search-results" id="searchResults"></div>
+    <div class="search-foot">按 Enter 打开第一个结果 · Ctrl + K 随时唤起搜索</div>
+  </div>
+</div>
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+  <button class="lightbox-close" type="button" aria-label="关闭大图">×</button>
+  <img src="" alt="">
+</div>
+<button class="to-top" id="toTop" type="button" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button>
 
+<script src="assets/js/apps.js"></script>
+<script type="module" src="assets/js/main.js"></script>
 </body>
 </html>

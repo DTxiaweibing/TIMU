@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dtxiaweibing.github.io/TIMU/sitemap.xml
