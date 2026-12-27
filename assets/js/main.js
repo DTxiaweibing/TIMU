@@ -210,6 +210,8 @@
     function place(animate) {
       track.style.transition = animate && !reduced ? 'transform 0.5s ease' : 'none';
       track.style.transform = 'translateX(' + (-pos * 100) + '%)';
+      // 无动画瞬移时强制回流，避免个别浏览器把归位动作也当成过渡动画（看起来像倒着滑）
+      if (!animate) void track.offsetWidth;
     }
     function syncSlides() {
       var idx = (pos - 1 + count) % count;
