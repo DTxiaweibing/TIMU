@@ -13,7 +13,7 @@
 .home-head small { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 4px; }
 
 /* ---------- 轮播 ---------- */
-.hero { position: relative; margin-bottom: 22px; }
+.hero { position: relative; margin-bottom: 22px; touch-action: pan-y; }
 .hero-viewport { overflow: hidden; border-radius: 16px; box-shadow: var(--shadow); }
 .hero-track { display: flex; transition: transform 0.5s ease; will-change: transform; }
 .hero-slide {
@@ -357,11 +357,15 @@
   .brand-mark { width: 34px; height: 34px; font-size: 18px; border-radius: 9px; }
   .home-head { font-size: 18px; margin-top: 14px; }
   .home-head small { display: none; }
-  .hero-slide { grid-template-columns: minmax(0, 1fr); padding: 22px 20px 26px; gap: 10px; text-align: left; }
+  .hero-slide { grid-template-columns: minmax(0, 1fr); padding: 22px 36px 28px; gap: 10px; text-align: left; }
   .hero-art { display: none; }
   .hero-title { font-size: 23px; }
   .hero-desc { font-size: 13.5px; margin-bottom: 14px; }
-  .hero-nav { display: none; }
+  .hero-nav { display: grid; width: 28px; height: 28px; background: rgba(255, 255, 255, 0.82); }
+  .hero-nav svg { width: 15px; height: 15px; }
+  .hero-prev { left: 4px; }
+  .hero-next { right: 4px; }
+  .hero-dots { margin-top: 8px; }
   .filter-count { margin-left: 0; width: 100%; padding: 2px 4px 0; }
   .post-card { gap: 12px; padding: 12px; }
   .post-thumb { width: 86px; height: 86px; border-radius: 10px; }

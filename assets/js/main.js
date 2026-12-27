@@ -185,61 +185,140 @@
     else applyFilter(state);
   }
 
-  /* ---------- 轮播 ---------- */
-  function initHero() {
-    var hero = $('#hero');
-    if (!hero) return;
-    var track = $('.hero-track', hero);
-    var slides = $$('.hero-slide', hero);
-    var dotsWrap = $('.hero-dots', hero);
-    var prev = $('.hero-prev', hero);
-    var next = $('.hero-next', hero);
-    if (slides.length < 2) return;
-    var index = 0;
-    var timer = null;
-    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    slides.forEach(function (_, i) {
+  /* ---------- 轮播（首尾克隆，无缝循环） ---------- */
+  function buildHeroDots(dotsWrap, count, onPick) {
+    for (var i = 0; i < count; i++) {
       var dot = document.createElement('button');
       dot.type = 'button';
       dot.className = 'hero-dot';
       dot.setAttribute('aria-label', '第 ' + (i + 1) + ' 张轮播');
-      dot.addEventListener('click', function () { go(i); });
       dotsWrap.appendChild(dot);
-    });
+    }
     var dots = $$('.hero-dot', dotsWrap);
+    dots.forEach(function (dot, i) {
+      dot.addEventListener('click', function () { onPick(i); });
+    });
+    return dots;
+  }
 
-    function go(i) {
-      index = (i + slides.length) % slides.length;
-      track.style.transform = 'translateX(' + (-index * 100) + '%)';
+  function createHeroController(track, allSlides, count, dots, reduced) {
+    var pos = 1; // 轨道位置：1..count 为真实页，0 和 count+1 为克隆页
+    var timer = null;
+    var animating = false;
+    var moveId = 0;
+
+    function place(animate) {
+      track.style.transition = animate && !reduced ? 'transform 0.5s ease' : 'none';
+      track.style.transform = 'translateX(' + (-pos * 100) + '%)';
+    }
+    function syncSlides() {
+      var idx = (pos - 1 + count) % count;
       dots.forEach(function (d, k) {
-        d.classList.toggle('is-active', k === index);
-        d.setAttribute('aria-current', k === index ? 'true' : 'false');
+        d.classList.toggle('is-active', k === idx);
+        d.setAttribute('aria-current', k === idx ? 'true' : 'false');
       });
-      slides.forEach(function (s, k) {
-        s.setAttribute('aria-hidden', k === index ? 'false' : 'true');
-        $$('a, button', s).forEach(function (el) { el.tabIndex = k === index ? 0 : -1; });
+      allSlides.forEach(function (s, k) {
+        var active = k === pos;
+        s.setAttribute('aria-hidden', active ? 'false' : 'true');
+        $$('a, button', s).forEach(function (el) { el.tabIndex = active ? 0 : -1; });
       });
+    }
+    function finishMove(id) {
+      if (id !== moveId || !animating) return;
+      animating = false;
+      if (pos === count + 1) { pos = 1; place(false); }
+      else if (pos === 0) { pos = count; place(false); }
+      syncSlides();
+    }
+    function goTo(target) {
+      if (animating) return;
+      pos = target;
+      animating = true;
+      var id = ++moveId;
+      place(true);
+      syncSlides();
+      window.setTimeout(function () { finishMove(id); }, reduced ? 30 : 600);
     }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
     function start() {
       stop();
       if (reduced || document.hidden) return;
-      timer = setInterval(function () { go(index + 1); }, 4800);
+      timer = setInterval(function () { goTo(pos + 1); }, 4800);
     }
-    prev.addEventListener('click', function () { go(index - 1); start(); });
-    next.addEventListener('click', function () { go(index + 1); start(); });
-    hero.addEventListener('mouseenter', stop);
-    hero.addEventListener('mouseleave', start);
-    hero.addEventListener('focusin', stop);
-    hero.addEventListener('focusout', start);
-    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
-    hero.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') { go(index - 1); start(); }
-      if (e.key === 'ArrowRight') { go(index + 1); start(); }
+    track.addEventListener('transitionend', function (e) {
+      if (e.target === track && e.propertyName === 'transform') finishMove(moveId);
     });
-    go(0);
-    start();
+    return {
+      goTo: goTo, start: start, stop: stop,
+      step: function (delta) { goTo(pos + delta); },
+      init: function () { place(false); syncSlides(); start(); },
+    };
+  }
+
+  function bindHeroControls(hero, prev, next, ctrl) {
+    prev.addEventListener('click', function () { ctrl.step(-1); ctrl.start(); });
+    next.addEventListener('click', function () { ctrl.step(1); ctrl.start(); });
+    hero.addEventListener('mouseenter', ctrl.stop);
+    hero.addEventListener('mouseleave', ctrl.start);
+    hero.addEventListener('focusin', ctrl.stop);
+    hero.addEventListener('focusout', ctrl.start);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) ctrl.stop(); else ctrl.start(); });
+    hero.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { ctrl.step(-1); ctrl.start(); }
+      if (e.key === 'ArrowRight') { ctrl.step(1); ctrl.start(); }
+    });
+  }
+
+  function bindHeroSwipe(hero, ctrl) {
+    var startX = 0;
+    var startY = 0;
+    var tracking = false;
+    hero.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) { tracking = false; return; }
+      tracking = true;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+      ctrl.stop();
+    }, { passive: true });
+    hero.addEventListener('touchend', function (e) {
+      if (!tracking) return;
+      tracking = false;
+      var t = e.changedTouches && e.changedTouches[0];
+      if (t) {
+        var dx = t.clientX - startX;
+        var dy = t.clientY - startY;
+        if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.2) ctrl.step(dx < 0 ? 1 : -1);
+      }
+      ctrl.start();
+    }, { passive: true });
+    hero.addEventListener('touchcancel', function () { tracking = false; ctrl.start(); }, { passive: true });
+  }
+
+  function initHero() {
+    var hero = $('#hero');
+    if (!hero) return;
+    var track = $('.hero-track', hero);
+    var originals = $$('.hero-slide', hero);
+    var dotsWrap = $('.hero-dots', hero);
+    var count = originals.length;
+    if (count < 2) return;
+
+    // 末尾克隆第一张、开头克隆最后一张：滚到克隆页后无动画瞬移回真实页，视觉上无缝循环
+    var firstClone = originals[0].cloneNode(true);
+    var lastClone = originals[count - 1].cloneNode(true);
+    firstClone.setAttribute('data-clone', 'first');
+    lastClone.setAttribute('data-clone', 'last');
+    track.appendChild(firstClone);
+    track.insertBefore(lastClone, originals[0]);
+
+    var allSlides = $$('.hero-slide', hero);
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var ctrl = null;
+    var dots = buildHeroDots(dotsWrap, count, function (i) { ctrl.goTo(i + 1); ctrl.start(); });
+    ctrl = createHeroController(track, allSlides, count, dots, reduced);
+    bindHeroControls(hero, $('.hero-prev', hero), $('.hero-next', hero), ctrl);
+    bindHeroSwipe(hero, ctrl);
+    ctrl.init();
   }
 
   /* ---------- 返回顶部 ---------- */
