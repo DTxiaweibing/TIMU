@@ -1,0 +1,1254 @@
+单选|By the time she arrived at the station, the train ____ for ten minutes.
+had left,had been gone,left,was leaving
+had been gone
+'By the time + past' calls for the past perfect, and 'for ten minutes' is a duration. 'Leave' is a punctual (非延续性) verb and cannot take a duration, so 'had left for ten minutes' is wrong; use the state form 'be gone': 'had been gone for ten minutes'. (Equivalently: 'had left ten minutes before'.)
+
+单选|Choose the sentence that is grammatically correct and stylistically best.
+Neither of the twins are willing to admit their mistake.,Neither of the twins is willing to admit his or her mistake.,Neither of the twins were willing to admitting their mistake.,Neither of the twins is willing to admitting his mistake.
+Neither of the twins is willing to admit his or her mistake.
+'Neither' is singular → 'is'. Pronoun agrees with a singular subject, so 'his or her' (or singular 'their' in modern usage). 'Willing to' takes a bare infinitive: 'admit', not 'admitting'.
+
+单选|Scientists have long known that regular exercise improves mood, but a recent study suggests that even a single 20-minute session of moderate activity can measurably lift the spirits of people who report feeling low. Participants who cycled at a gentle pace felt noticeably calmer within an hour, while those who sat quietly reading did not show the same shift. The passage mainly argues that
+reading is less enjoyable than cycling.,a short bout of exercise can improve mood in the short term.,long-term exercise is the only cure for low mood.,mood changes cannot be measured scientifically.
+a short bout of exercise can improve mood in the short term.
+The passage's central claim is that a single 20-minute session produced measurable short-term mood improvement, which matches B. A, C and D misread or overstate the text.
+
+单选|The word 'meticulous' most nearly means
+careless about small mistakes,extremely careful about details,loud and dramatic,quickly finished
+extremely careful about details
+'Meticulous' means showing great attention to detail, extremely careful and precise. It comes from Latin 'metus' (fear), hence 'fearful of making mistakes'.
+
+单选|Fill in the blank: 'Not until the results were announced ____ how nervous he had been.'
+he realized,did he realize,he did realize,realized he
+did he realize
+A fronted negative adverbial ('Not until…') triggers subject–auxiliary inversion in the main clause: 'did he realize'.
+
+单选|Choose the correct preposition: 'The village is famous ____ its handmade paper.'
+of,for,with,at
+for
+'Famous for' takes the thing something is known for. 'Famous as' would take the identity or role.
+
+单选|'____ the heavy rain, the match went ahead as planned.'
+Because of,In spite of,Instead of,As a result of
+In spite of
+The clause signals contrast — the match happened even though it rained heavily — so a concession phrase is needed. 'In spite of' fits.
+
+单选|Migration is not a mistake. Birds that fly thousands of kilometres every autumn are not lost; their journeys are shaped by inherited maps refined over millions of years. When we tag them and follow their signals, we do not learn where they went — we learn what they knew all along. The author's main point is that
+modern tracking technology has invented bird migration.,birds migrate randomly and often get lost.,bird migration is guided by long-established， inherited navigation.,migration should be studied only in autumn.
+bird migration is guided by long-established， inherited navigation.
+Key phrase: 'inherited maps refined over millions of years'. The passage frames tracking as confirming what birds already know, i.e. an inherited navigation ability.
+
+单选|Word choice: 'Her explanation was so ____ that even the youngest students understood.'
+obscure,lucid,verbose,cryptic
+lucid
+'Lucid' means clear and easy to understand. Obscure, verbose and cryptic all imply the opposite.
+
+单选|Choose the best word: "The manager insisted that the report ___ submitted by Friday."
+is,be,was,would be
+be
+After "insist that" in the sense of a demand, the subordinate clause uses the subjunctive (bare infinitive form): "be submitted".
+
+单选|Choose the best word: "Not until he apologized ___ willing to speak to him again."
+she was,was she,she is,did she
+was she
+Sentences beginning with "Not until…" invert subject and verb in the main clause: "was she willing".
+
+单选|Complete: "The plan ___ by the committee for next weekend's trip has been cancelled."
+arranging,arranged,to arrange,arranges
+arranged
+The plan is acted upon, so the past participle "arranged" functions as a passive modifier: "the plan (which was) arranged".
+
+单选|Choose the correct meaning: "His remarks were completely off the mark."
+very accurate,very brief,incorrect or irrelevant,difficult to hear
+incorrect or irrelevant
+"Off the mark" is an idiom meaning "wrong" or "missing the point".
+
+单选|Choose the correct tense: "By the time we arrived, the film ___ ."
+already started,had already started,was already starting,has already started
+had already started
+Two past events; the film starting happens before arriving, so use past perfect: "had already started".
+
+单选|Fill in: "___ hard he tried, he could not solve the problem."
+However,Whatever,Whenever,Wherever
+However
+"However + adjective/adverb" introduces a concession: "however hard he tried" = 无论多么努力.
+
+单选|Best synonym for "reluctant" in: "He was reluctant to admit his mistake."
+eager,proud,unwilling,quick
+unwilling
+"Reluctant" = unwilling and hesitant to do something. "Eager" is its opposite.
+
+单选|Fill in: "I look forward to ___ from you soon."
+hear,hearing,heard,be heard
+hearing
+"Look forward to" is followed by a gerund (or noun) — "hearing".
+
+单选|Complete: "The meeting room ___ right now, so we'll have to meet in the library."
+is cleaning,has cleaned,is being cleaned,was cleaned
+is being cleaned
+"Right now" signals an action in progress, and the room receives the action, so use the present continuous passive: is/are being + past participle → "is being cleaned".
+
+单选|Choose the best conjunction: "___ he was tired, he finished the report."
+Because,So,Although,Unless
+Although
+The two clauses contrast (tired but still finished) — "Although" introduces the concession.
+
+单选|Which sentence is grammatically correct?
+There is many reasons for this.,There are many reason for this.,There are many reasons for this.,There is many reason for this.
+There are many reasons for this.
+Plural subject "reasons" takes plural verb "are". "Reasons" is the plural form.
+
+单选|"The report needs ___ by Friday." Choose the correct completion.
+finish,finishing,to finish,finished
+finishing
+"Need + gerund" carries a passive sense (the report needs to be finished). Both "needs finishing" and "needs to be finished" are correct; only the gerund appears here.
+
+单选|Complete: "If I ___ harder, I would have passed the exam."
+study,studied,had studied,would study
+had studied
+Third conditional (past unreal): "If + past perfect, would have + past participle". → "had studied … would have passed".
+
+单选|Choose the correct relative pronoun: "The book ___ I borrowed is on the table."
+who,whom,which,whose
+which
+"Which" refers to things; "who/whom" to people. The antecedent is "the book" (thing).
+
+单选|Which sentence expresses a strong obligation?
+You might come to the meeting.,You could come to the meeting.,You must come to the meeting.,You may come to the meeting.
+You must come to the meeting.
+"Must" indicates strong obligation. "Might", "could", and "may" express possibility or permission, not obligation.
+
+单选|Choose the best answer: "Professor Li gave a lecture on climate change, ___ most of the students showed great interest."
+in which,which,that,in that
+in which
+The relative clause needs a preposition because the fixed phrase is "show interest in something" (the lecture). "In which" introduces a non-restrictive clause after the comma; "that" cannot follow a comma or a preposition in a relative clause, and "which" alone leaves "interest" without its preposition.
+
+单选|Choose the best answer: "It is no use ___ over spilt milk; let's think about how to avoid the same mistake next time."
+crying,to cry,cry,cried
+crying
+"It is no use / no good + doing" is a fixed pattern in which the formal subject "it" stands for the -ing form. The proverb "It is no use crying over spilt milk" means there is no point in regretting what cannot be changed.
+
+单选|"I wish I ___ his phone number." (I don't know it now.)
+know,knew,had known,would know
+knew
+"Wish" for a present unreal situation takes the past subjunctive: "I wish I knew".
+
+单选|Complete the inversion: "Only when the storm had passed ___ to leave the shelter."
+we were allowed,were we allowed,we allowed,allowed we
+were we allowed
+"Only + adverbial (clause)" at the start of a sentence triggers partial inversion in the main clause: the auxiliary comes before the subject → "were we allowed". The "when" clause itself is not inverted.
+
+单选|Choose the correct tag question: "You've finished the report, ___?"
+aren't you,didn't you,isn't it,haven't you
+haven't you
+The main clause uses present perfect ("have finished") — the tag uses the same auxiliary in negative form: "haven't you".
+
+单选|Emphasise the subject: "___ Marie who won the prize."
+She was,There was,That was,It was
+It was
+Cleft sentence for emphasis: "It was Marie who won the prize." ("It was X that/who Y" pattern.)
+
+单选|"The car ___ engine broke down is mine." Choose the correct relative pronoun.
+which,who,whose,that
+whose
+Possession — the car's engine — uses "whose", even for inanimate nouns.
+
+单选|Choose the correct articles: "She plays ___ piano well and often plays ___ basketball after school."
+a; a,the; the,/; the,the; /
+the; /
+In standard school English, musical instruments take the definite article (play the piano, play the violin), while ball games and sports take no article (play basketball, play football). So the answer is "the; /".
+
+单选|Mixed conditional: "If she had studied harder, she ___ a doctor now."
+is,would have been,will be,would be
+would be
+Mixed conditional: past unreal condition + present unreal result. "Had studied" + "would be".
+
+单选|The phrasal verb "put off" means:
+start,impress,remove,postpone
+postpone
+"Put off" = postpone, delay. ("She put off the meeting until next week.")
+
+单选|Choose the register-appropriate sentence for a formal email:
+Hey， can you send me the doc ASAP? Need it right now!,Send it now.,Please send me the document at your earliest convenience.,Yo， need that file!
+Please send me the document at your earliest convenience.
+Formal register: polite framing ("please"), formal vocabulary ("document"), no slang, no all-caps or exclamation marks.
+
+单选|Complete: "He suggested that she ___ the offer."
+accepts,accepted,accept,would accept
+accept
+"Suggest that" triggers the subjunctive: bare infinitive "accept", regardless of subject.
+
+单选|"The children ___ playing in the garden when it started to rain."
+have been,was,are,were
+were
+Past continuous for an ongoing past action: "were playing". Subject "children" is plural.
+
+单选|Fill in: "Not only ___ tired, but he was also hungry."
+he was,he had been,did he,was he
+was he
+"Not only" at the start triggers inversion: "was he tired".
+
+单选|Choose the correct completion: "By the time you arrive, I ___ dinner."
+cook,am cooking,will have cooked,cooked
+will have cooked
+Future perfect: an action completed before another future action. "By the time you arrive, I will have cooked dinner."
+
+单选|Which sentence contains an error?
+Everyone in the class was asked to bring a packed lunch.,Each of the boys have finished the homework.,The team is playing well this season.,Statistics is a difficult subject.
+Each of the boys have finished the homework.
+"Each of + plural noun" as subject takes a singular verb → "has", not "have". Correct: "Each of the boys has finished the homework." A ("everyone … was"), C ("the team is", the team as a unit) and D ("statistics" as a subject of study takes a singular verb) are all correct.
+
+单选|The word "pragmatic" most nearly means:
+concerned with practical results,unreasonably strict,concerned with abstract theory,overly emotional
+concerned with practical results
+"Pragmatic" describes an approach focused on practical results rather than abstract principles.
+
+单选|Choose the best answer: "It won't be long ___ we know the result of the experiment."
+since,until,when,before
+before
+"It won't be long before ..." is a fixed pattern meaning "soon". Compare "It is/has been + time + since ..." (time that has passed since an event), which does not fit a future meaning.
+
+单选|Choose the correct passive form: "They will build a new hospital next year."
+A new hospital will be built next year.,A new hospital is built next year.,A new hospital was built next year.,A new hospital will build next year.
+A new hospital will be built next year.
+Future passive: will be + past participle → "will be built".
+
+单选|"Remember ___ the door when you leave the lab tonight." Choose the correct completion.
+locking,locked,lock,to lock
+to lock
+"Remember to do" = don't forget to do something in the future; "remember doing" = recall something already done. Locking the door tonight has not happened yet, so "remember to lock".
+
+单选|"I'd rather you ___ anything about the plan to others for the time being."
+didn't say,don't say,won't say,haven't said
+didn't say
+"Would rather + clause" takes the subjunctive: the past simple for a present or future wish ("I'd rather you didn't say …"), and the past perfect for a past one ("I'd rather you hadn't said …").
+
+单选|Which sentence is a rhetorical question (not expecting an answer)?
+What time is it?,Who could have imagined such beauty?,How do you get to the station?,Where are you going?
+Who could have imagined such beauty?
+A rhetorical question is asked for effect, not information. B expresses wonder; the others seek real answers.
+
+单选|"By the age of thirty, he ___ three languages." Choose the tense:
+learns,had learned,was learning,learn
+had learned
+Completed by a specific past time → past perfect: "had learned".
+
+单选|Choose the best answer: "Despite repeated warnings, the factory continued to discharge waste into the river, showing a complete ___ for the environment."
+regard,concern,respect,disregard
+disregard
+"Despite repeated warnings" and "continued to discharge waste" show the factory did not care; "disregard for" means lack of attention or respect. The other three words are positive and contradict the context.
+
+单选|Choose the best answer: "Not ___ what to do next, the young man turned to his teacher for advice."
+knowing,known,to know,having been known
+knowing
+The subject "the young man" performs the action of knowing, so an active present participle is used as an adverbial of reason, with "not" placed before it. "Known" and "having been known" are passive, and "to know" would express purpose, which does not fit the meaning.
+
+单选|Choose the best answer: "Either the students or their teacher ___ going to attend the conference this afternoon."
+are,were,be,is
+is
+With "either ... or ..." the verb agrees with the nearer subject (the principle of proximity). The nearer subject is "their teacher" (singular), and "this afternoon" calls for the present tense, so "is".
+
+单选|The word "cacophony" refers to:
+harmonious music,a harsh mixture of sounds,prolonged silence,a gentle， melodic solo
+a harsh mixture of sounds
+From Greek kakos (bad) + phōnē (sound): a jarring blend of unpleasant sounds.
+
+单选|Choose the best answer: "The new policy, if ___ properly, will benefit thousands of rural families."
+carried out,carrying out,to carry out,carries out
+carried out
+This is an elliptical clause: "if (it is) carried out properly". The subject "the new policy" is the receiver of the action, so the past participle is needed; "carries out" lacks a subject and "carrying out" would be active.
+
+单选|Choose the best answer: "___ we will hold the sports meeting depends on the weather."
+If,That,What,Whether
+Whether
+A subject clause expressing "yes or no" must be introduced by "whether"; "if" cannot introduce a subject clause at the start of a sentence. "That" would state a fact, which cannot "depend on" anything, and "what" needs a missing element in the clause, but the clause is already complete.
+
+单选|"He is ___ European, and his wife is ___ Asian." Choose the articles.
+a; an,an; a,an; an,a; a
+a; an
+The choice of a/an depends on the first sound, not the first letter. "European" begins with the consonant sound /j/ → "a European"; "Asian" begins with the vowel sound /eɪ/ → "an Asian".
+
+单选|Choose the correct tense: "She said she ___ to Paris the month before and had loved the trip."
+had been,was going,goes,will go
+had been
+In reported speech, a visit that happened before the moment of saying ("the month before") takes the past perfect. "Had been to" means she visited and came back, which fits "had loved the trip"; "goes" and "will go" break the sequence of tenses, and "was going" would describe a plan, not a finished trip.
+
+单选|The word "benevolent" most nearly means:
+brilliantly clever,extremely cautious,hostile,well-meaning and kindly
+well-meaning and kindly
+From Latin bene volens (well-wishing) — kindly disposed toward others.
+
+单选|Choose the correct adjective order: "She bought a ___ dress."
+silk beautiful red,beautiful silk red,red beautiful silk,beautiful red silk
+beautiful red silk
+English adjective order: opinion, size, age, shape, colour, origin, material. So: beautiful (opinion) → red (colour) → silk (material).
+
+单选|Choose the correct conjunction: "___ you leave now, you'll miss the bus."
+If,Although,Unless,Because
+Unless
+"Unless" = if not: unless you leave = if you don't leave, you'll miss it.
+
+单选|"Within an hour, the rumour had been ___ the whole office." Choose the correct phrasal verb.
+put off,put up,passed around,got up
+passed around
+"Pass around" = to spread or share among a group. The rumour had been passed around the whole office. "Put off" = postpone, "put up" = raise or build, "get up" = rise from bed.
+
+单选|Choose the best answer: "—Your hands are covered in mud! —I ___ in the garden all morning."
+worked,have been working,had worked,am working
+have been working
+The present perfect continuous expresses an action that continued up to now and has a visible present result (muddy hands). "Had worked" needs a past reference point, and "worked" does not link the action to the present.
+
+单选|"Tranquil" most nearly means:
+noisy and crowded,calm and peaceful,anxious,bright and colourful
+calm and peaceful
+Tranquil: free from disturbance; calm and quiet (e.g. a tranquil lake). "Noisy and crowded" is its opposite.
+
+单选|"He insists ___ paying the bill." Choose the preposition.
+at,on,in,for
+on
+"Insist on + gerund" is the standard collocation.
+
+单选|Choose the correct participial adjective: "The ___ audience gave a standing ovation."
+excite,exciting,excited,excitement
+excited
+"Excited" describes people feeling emotion. "Exciting" describes things causing that emotion.
+
+单选|Choose the best answer: "It was ___ exciting a match that all the fans stood up and cheered."
+such,so,such an,very
+so
+The pattern is "so + adjective + a/an + singular noun + that ...": "so exciting a match". With "such" the order would be "such an exciting match", so "such" and "such an" do not fit before "exciting a"; "very" cannot introduce a "that" result clause.
+
+单选|The idiom "once in a blue moon" means:
+very often,very rarely,next month,at night only
+very rarely
+"Once in a blue moon" = very rarely, hardly ever.
+
+单选|"Frugal" most nearly means:
+wasteful,careful with money,generous with gifts,lazy
+careful with money
+Frugal: sparing or economical with money or food (e.g. a frugal lifestyle). "Wasteful" is its opposite.
+
+单选|Modal in the past: "You ___ have called; I was worried."
+will,would,must,should
+should
+"Should have + past participle" expresses a past obligation not fulfilled — mild regret or reproach.
+
+单选|"Don't call me at three tomorrow afternoon. I ___ my driving test then."
+took,was taking,will be taking,have taken
+will be taking
+Future continuous (will be + -ing) describes an action that will be in progress at a specific future moment (three tomorrow afternoon): "I will be taking my driving test then."
+
+单选|Choose the best answer: "Of all the proposals, this one is ___ the most practical; we should adopt it at once."
+very,by far,much more,so
+by far
+To intensify a superlative we use "by far" (or "much"): "by far the most practical". "Very" and "so" cannot come before "the most", and "much more" is used with comparatives.
+
+单选|Choose the best answer: "The meeting had to be ___ because the chairman suddenly fell ill."
+called on,called up,called for,called off
+called off
+"Call off" means to cancel, which fits a meeting that cannot take place because the chairman is ill. "Call on" means visit or ask someone to do something, "call up" means telephone or bring to mind, and "call for" means require.
+
+单选|"Ubiquity" refers to:
+the state of being everywhere,the quality of being useful,a form of art,a rare occurrence
+the state of being everywhere
+Ubiquity = the state of being present everywhere at once.
+
+单选|Choose the best answer: "___ for your timely help, we would never have finished the project on schedule."
+Were it not,If it were not,Had it not been,Without it had been
+Had it not been
+The main clause "would never have finished" refers to the past, so the condition is a past unreal one: "If it had not been for ...", which with inversion becomes "Had it not been for ...". "Were it not for" and "If it were not for" refer to the present.
+
+单选|"It is important that everyone ___ the meeting on time."
+attends,attended,attend,will attend
+attend
+After "It is important that", the present subjunctive uses the bare infinitive: "attend".
+
+单选|"With all the homework ___, he went out to play football."
+finishing,finished,to finish,finishes
+finished
+"With + object + past participle" shows a completed, passive relation: the homework had been finished. "To finish" would mean the homework was still to be done, which contradicts going out to play; "finishing" would make the homework the doer.
+
+单选|The phrasal verb "come across" means:
+to encounter unexpectedly,to travel across a country,to cross out,to give up
+to encounter unexpectedly
+"Come across" = encounter or find unexpectedly. "I came across an old letter."
+
+单选|"Fastidious" describes someone who is:
+eager and hasty,very careful about detail,unusually cheerful,socially withdrawn
+very careful about detail
+Fastidious: very attentive to detail, hard to please. Not the same as fussy in a negative sense — closer to meticulous.
+
+单选|"I ___ this book three times." (repeated action, from past to now)
+read,was reading,have read,will read
+have read
+Present perfect for past-to-now experience with number of repetitions.
+
+单选|"___ the meeting room left unlocked, anyone could walk in and take the files."
+Leaving,Left,Having left,With
+With
+"With + noun + past participle" forms an absolute structure showing a circumstance: with the room (being) left unlocked. "Leaving"/"Having left" would need the main-clause subject (anyone) to be the one who left the room, which is illogical, and "Left" alone cannot take its own subject here.
+
+单选|"It was not until he had finished the report ___ he realized how much he had learned from the project."
+when,before,until,that
+that
+This is the emphatic pattern "It was not until ... that ...". The clause after "not until" is the emphasized part, and "that" is required to complete the cleft sentence; "when", "before" or a repeated "until" cannot fill this slot.
+
+单选|The phrasal verb "give up" means:
+take care of,start,surrender or quit,postpone
+surrender or quit
+Give up = to stop trying, to surrender or renounce something.
+
+单选|"Pertinent" most nearly means:
+polite,quick,largely irrelevant,directly relevant
+directly relevant
+Pertinent = directly relevant to the matter at hand; apt.
+
+单选|Reported speech: "He said, 'I am tired.'" → He said that he ___ tired.
+had been,is,was,will be
+was
+Past-tense reporting verb → shift the reported present to past: "was".
+
+单选|"Look at those dark clouds! It ___ rain."
+rains,is going to,rained,has rained
+is going to
+"Be going to" expresses a prediction based on present evidence (the dark clouds you can see now). The other forms do not express a future prediction.
+
+单选|Choose the adjective: "I was ___ by his generosity."
+surprisingly,surprise,surprising,surprised
+surprised
+"Surprised" describes the person feeling; "surprising" describes the thing causing it.
+
+单选|The phrasal verb "break down" (of a machine) means:
+start working,clean thoroughly,reduce in price,stop working
+stop working
+"Break down" for a machine = to stop functioning.
+
+单选|"Prudent" most nearly means:
+reckless,creative,wealthy,wisely cautious
+wisely cautious
+Prudent: acting with careful thought about future consequences.
+
+单选|"I wish I ___ paid more attention in class."
+would,have,will,had
+had
+"Wish + past perfect" for regret about the past: "had paid".
+
+单选|"If only I ___ the truth earlier."
+knew,know,would know,had known
+had known
+"If only + past perfect" — regret about a past unreal situation.
+
+单选|"She is ___ tall ___ her sister."
+such / that,so / that,as / as,more / than
+as / as
+Equal comparison: as tall as. "So…that" indicates result; "such…that" for nouns.
+
+单选|The phrasal verb "look up" (in a dictionary) means:
+search for information,raise your eyes,improve,admire
+search for information
+"Look up" (a word) = to search for it in a reference source.
+
+单选|"Candid" is closest in meaning to:
+sneaky,polite,frank,clever
+frank
+Candid = frank, both mean openly truthful.
+
+单选|"This book ___ published in 1980."
+will be,has been,is,was
+was
+Specific past time (1980) → simple past passive: "was published".
+
+单选|"My uncle, ___ is a doctor, gave me some advice."
+who,which,what,that
+who
+Non-defining relative clause referring to a person: "who".
+
+单选|"I don't know what ___ ."
+doing,should I do,do I do,to do
+to do
+"Wh-word + infinitive" is a compact substitute for a clause: know what to do.
+
+单选|The phrasal verb "set up" (a company) means:
+resell,close down,postpone,establish
+establish
+"Set up" = to establish or found.
+
+单选|"Reticent" describes someone who is:
+eager to share opinions,extremely angry,unwilling to speak freely,polite to a fault
+unwilling to speak freely
+Reticent: reserved in speech, disinclined to talk.
+
+单选|"I wish I ___ taller."
+have been,will be,were,am
+were
+Wish + past subjunctive for present unreal: "I wish I were taller".
+
+单选|"By next month, they ___ here for a year."
+will have lived,are living,have lived,will live
+will have lived
+Future perfect for actions completed by a future point: "will have lived".
+
+单选|The word "ephemeral" means:
+hidden,lasting for many centuries,lasting a very short time,important
+lasting a very short time
+Ephemeral: lasting for a very short time (e.g., mayflies, fads).
+
+单选|"It's high time we ___ home."
+go,will go,going,went
+went
+"It's (high) time + past subjunctive": expresses the action should already have happened.
+
+单选|Choose the correctly punctuated sentence:
+My brother， who lives in Paris is a doctor.,My brother， who lives in Paris， is a doctor.,My brother who lives， in Paris is a doctor.,My brother who lives in Paris， is a doctor.
+My brother， who lives in Paris， is a doctor.
+Non-defining relative clause needs commas on both sides.
+
+单选|"By the time the rescue team arrived, the trapped miners ___ underground for nearly 40 hours."
+were,have been,had been,would be
+had been
+"By the time + past simple" calls for the past perfect in the main clause for an action/state lasting up to that past moment. The miners had been underground for 40 hours before the rescue team arrived.
+
+单选|The word "malevolent" most nearly means:
+poorly written,wishing harm on others,misinformed,kind and helpful to others
+wishing harm on others
+Malevolent: having or showing a wish to do evil to others; from Latin male (badly) + volens (wishing). Antonym of benevolent.
+
+单选|Choose the correct: "If it ___ tomorrow, we'll cancel."
+rained,will rain,rains,would rain
+rains
+First conditional: if + present, will + verb.
+
+单选|"Hardly had the speaker finished his speech ___ the audience burst into warm applause."
+until,than,when,after
+when
+The fixed pattern is "Hardly/Scarcely had ... done ... when ..." (= No sooner had ... done ... than ...), meaning "as soon as". "Than" goes only with "no sooner"; "until" and "after" do not fit this structure.
+
+单选|The best synonym for "exacerbate" is:
+ignore,explain,improve,worsen
+worsen
+Exacerbate: make (a problem or situation) worse.
+
+单选|"He is used to ___ early."
+gets up,get up,getting up,got up
+getting up
+"Be used to + gerund" = be accustomed to (doing).
+
+单选|"The window ___ broken by the storm."
+is,were,did,was
+was
+Past passive: subject singular + was + past participle.
+
+单选|"Obsolete" means:
+newly invented,very expensive,widely popular,no longer in use
+no longer in use
+Obsolete: no longer produced or used; out of date (e.g., floppy disks are now obsolete).
+
+单选|Complete: "She spoke ___ that everyone understood."
+such slowly,so slow,so slowly,very slow
+so slowly
+"So + adverb + that" clause; adverb form of slow is "slowly".
+
+单选|The best synonym for "cordial" is:
+cold,unhappy,friendly and warm,polite but distant
+friendly and warm
+Cordial: warm and friendly.
+
+单选|"___ in the 1950s, the bridge is still in good condition and carries thousands of cars every day."
+Built,Building,Having built,To build
+Built
+The bridge is the receiver of the action (it was built), so a past participle is needed as an adverbial: "Built in the 1950s". "Building"/"Having built" imply the bridge did the building, and "To build" expresses purpose, which does not fit.
+
+单选|"Vindicate" most nearly means:
+ignore,punish for a serious crime,hide,clear from blame or suspicion
+clear from blame or suspicion
+Vindicate: clear (someone) of blame or suspicion.
+
+单选|Complete: "He is the man ___ helped me yesterday."
+whom,which,who,whose
+who
+"Who" refers to people as subject of relative clause.
+
+单选|"Neither John nor his brothers ___ willing to go."
+are,was,am,is
+are
+In "neither…nor", the verb agrees with the nearer subject ("brothers", plural) → "are".
+
+单选|"Precocious" describes a child who is:
+sick often,unusually mature for their age,physically small for their age,very shy
+unusually mature for their age
+Precocious: (of a child) showing mature qualities at an unusually early age.
+
+单选|"The factory ___ my father worked twenty years ago has been turned into a museum of industry."
+where,which,that,when
+where
+In the relative clause "my father worked ___ twenty years ago", the clause already has a subject and the intransitive verb "worked"; the antecedent "factory" is a place adverbial (worked in the factory), so "where" (= in which) is needed. "Which"/"that" would need a preposition: in which.
+
+单选|"Loquacious" describes someone who is:
+financially generous,silent and reserved,physically clumsy,very talkative
+very talkative
+Loquacious: tending to talk a great deal; from Latin loquax (talkative). Antonym of reticent or taciturn.
+
+单选|"I don't know ___ he will come."
+which,that,if that,whether
+whether
+Reported yes-no question: use "whether" (or "if") to introduce.
+
+单选|The best synonym for "transient" is:
+hidden,lasting only a short time,extremely valuable,permanent
+lasting only a short time
+Transient: lasting only for a short time; impermanent.
+
+单选|"Never before ___ such a beautiful painting."
+I had seen,I have seen,I saw,have I seen
+have I seen
+Fronted "never before" triggers subject-auxiliary inversion.
+
+单选|"The old man, ___ in the armchair with a newspaper in his hand, soon fell asleep."
+seating,seated,to seat,was seated
+seated
+"Seat" is a transitive verb (seat oneself), so "be seated" describes the state of sitting. As a non-finite parenthetical modifier, the past participle "seated" is used. "Seating" would need an object; "to seat" expresses purpose; "was seated" would create a second finite verb without a conjunction.
+
+单选|"Zealous" describes someone:
+showing great enthusiasm,showing little interest,chronically ill,socially awkward
+showing great enthusiasm
+Zealous: having or showing great energy and enthusiasm for a cause.
+
+单选|— Shall we go hiking in the mountains this weekend? — ___ I've been looking forward to it for ages.
+Why not?,It depends.,Never mind.,That's all right.
+Why not?
+"Why not?" expresses agreement with a suggestion, which matches "I've been looking forward to it". "It depends" shows uncertainty; "Never mind" responds to an apology or comforts someone; "That's all right" replies to thanks or an apology.
+
+单选|"Perennial" means:
+lasting for a long time,very short-lived,occurring in early winter,hidden underground
+lasting for a long time
+Perennial: continuing through many years (of plants: living more than 2 years); recurring.
+
+单选|"It is the second time that she ___ the Great Wall, and she is still amazed by it."
+visits,visited,had visited,has visited
+has visited
+In the pattern "It is the first/second... time that ...", the that-clause uses the present perfect. ("It was the ... time that ..." would take the past perfect.)
+
+单选|"Of the two sisters, Mary is ___, but Jane is the more outgoing."
+taller,the tallest,the taller,tallest
+the taller
+When comparing two people with "of the two", English uses "the + comparative": "Of the two sisters, Mary is the taller." The superlative is used for three or more; "taller" without "the" needs "than".
+
+单选|"Impeccable" most nearly means:
+unusually loud,extremely dirty,very tired,without fault
+without fault
+Impeccable: in accordance with the highest standards; faultless.
+
+单选|Choose the correct: "He denied ___ the money."
+stealing,having stole,stole,to steal
+stealing
+"Deny" is followed by a gerund.
+
+单选|"He used to ___ in a big city, but now he lives in the countryside."
+lives,living,lived,live
+live
+"Used to + base verb" describes a past habit or state that is no longer true. Compare "be used to + -ing" (be accustomed to doing).
+
+单选|"Circumspect" describes someone who is:
+always cheerful,extremely tall,wary and unwilling to take risks,reckless and quick to take risks
+wary and unwilling to take risks
+Circumspect: cautious; considering all circumstances before acting.
+
+单选|"He speaks English ___ his brother."
+as better than,so well than,as well as,so good as
+as well as
+Equal comparison of adverb "well": as well as.
+
+单选|"Placid" describes something:
+extremely angry,very fast,calm and peaceful,chaotic
+calm and peaceful
+Placid: not easily upset or excited; calm.
+
+单选|"The professor, ___ book is famous, will speak tonight."
+whose,whom,who,that
+whose
+Possessive relative pronoun: "whose".
+
+单选|"If they were invited, they ___ to the party."
+come,would come,came,will come
+would come
+Second conditional (unreal present/future): if + past simple, would + base verb → "would come".
+
+单选|"Verbose" describes writing that is:
+hidden in code,extremely concise,using too many words,beautifully illustrated
+using too many words
+Verbose: using more words than needed; wordy.
+
+单选|"___ carefully he drove, he still couldn't avoid the accident on the icy road."
+However,Whatever,No matter,Though
+However
+"However + adverb/adjective + subject + verb" means "no matter how": However carefully he drove = No matter how carefully he drove. "No matter" needs "how"; "Whatever" modifies nouns; "Though" cannot be followed directly by "carefully he drove".
+
+单选|"Adroit" describes someone who is:
+clever or skillful,slow to react,extremely angry,always tired
+clever or skillful
+Adroit: clever or skillful in using the hands or mind.
+
+单选|"He must ___ working late."
+be,been,to be,being
+be
+Present-tense deduction: "must be working" (right now).
+
+单选|"Superfluous" means:
+more than is needed,very cold,essential to success,unusual
+more than is needed
+Superfluous: unnecessary, especially through being more than enough.
+
+单选|Choose the correct: "The bread ___ fresh."
+smell,smells,is smelling,were smelling
+smells
+Sense verbs (smell, taste, feel) as linking verbs take simple present + adjective, not continuous.
+
+单选|"By this time next year, I ___ my degree."
+have finished,will have finished,will finish,finish
+will have finished
+Future perfect for action completed by a specified future time.
+
+单选|"Tenacious" describes someone who is:
+physically strong,easily discouraged,very quiet and reserved,persistent and determined
+persistent and determined
+Tenacious: holding firmly to a purpose; persistent and determined (from Latin tenere, to hold). "Easily discouraged" is roughly its opposite.
+
+单选|"He is the only one of the students who ___ good at math."
+is,am,are,were
+is
+"The only one" is singular (referring to "he", not "students") → "is".
+
+单选|"Idiosyncratic" means:
+extremely loud,typical of a large group,chronically ill,peculiar to one individual
+peculiar to one individual
+Idiosyncratic: relating to idiosyncrasy — a mode of behavior or way of thought peculiar to an individual.
+
+单选|Complete: "___ she is very rich, she lives simply."
+Although,Since,As,Because
+Although
+The clause signals contrast → concessive conjunction "although".
+
+单选|"___ you need any further information, please do not hesitate to contact our office."
+Should,Would,Had,Were
+Should
+This is an inverted conditional: "Should you need ..." = "If you should need ...", used for a possible future situation in formal writing. "Had" would require a past participle ("Had you needed"), "Were" would need "were to" ("Were you to need"), and "would" cannot open a conditional clause.
+
+单选|"Convivial" describes an atmosphere or person that is:
+friendly and lively,silent and formal,extremely dangerous,physically small
+friendly and lively
+Convivial: friendly, lively, and enjoyable.
+
+单选|"She hasn't finished her homework, ___?"
+has she,hasn't she,does she,did she
+has she
+Question tag: negative main clause → positive tag, using the same auxiliary: has she.
+
+单选|"Resilient" describes someone who is:
+quick to recover from difficulties,slow to adapt to new situations,easily broken or upset,loud and boisterous
+quick to recover from difficulties
+Resilient: able to withstand or recover quickly from difficult conditions (from Latin resilire, to spring back). "Easily broken or upset" (fragile) is its opposite.
+
+单选|"Not only was she late, but she ___ forgot her books."
+too,also,either,neither
+also
+Correlative: "not only … but (she) also …".
+
+单选|"Without your help yesterday, I ___ the work on time."
+couldn't finish,can't finish,couldn't have finished,won't finish
+couldn't have finished
+"Without your help" is an implied if-clause (= If you hadn't helped me). Because the situation is in the past ("yesterday"), the main clause takes the past-unreal form could/would + have + past participle: "couldn't have finished". "Couldn't finish" would describe a present or future unreal result.
+
+单选|"Gregarious" describes someone who is:
+sociable and outgoing,shy and easily embarrassed,very tall,musically talented
+sociable and outgoing
+Gregarious: fond of the company of others; sociable.
+
+单选|"___ in thought, he almost ran into the car in front of him."
+Losing,Lost,To lose,Having lost
+Lost
+"Be lost in thought" means "be deep in thought". The past participle "Lost" works as an adverbial describing the subject's state. "Losing" / "Having lost" would mean he actively lost something.
+
+单选|"Quixotic" describes someone or something:
+idealistic and impractical,practical and level-headed,extremely ordinary,physically weak
+idealistic and impractical
+Quixotic: exceedingly idealistic; unrealistic and impractical (from Don Quixote).
+
+单选|"He asked me ___ I could help."
+that,if,what,which
+if
+Reported yes-no question: "if" (or "whether") introduces the clause.
+
+单选|"He is ___ interested in music that he plays for hours."
+so,such,very,too
+so
+"So + adjective + that": so interested in music that…
+
+单选|"Immaculate" describes something:
+perfectly clean and tidy,very old,extremely dangerous,cheaply and poorly made
+perfectly clean and tidy
+Immaculate: perfectly clean or tidy; without a flaw.
+
+单选|"They ___ working on the project all day."
+has been,have been,was,is
+have been
+Plural subject + present perfect continuous: have been working.
+
+单选|"Lethargic" describes someone who is:
+sluggish and apathetic,highly energetic,very rich,extremely funny
+sluggish and apathetic
+Lethargic: sluggish and apathetic; lacking energy.
+
+单选|"She sings ___ the birds in the morning."
+like,as,than,so
+like
+"Like + noun" for comparison.
+
+单选|"He was ___ tired ___ he fell asleep immediately."
+very … that,so … that,too … to,such … that
+so … that
+"So + adjective + that" clause.
+
+单选|"Redundant" means:
+extremely important,no longer needed,very colorful,physically strong
+no longer needed
+Redundant: not or no longer needed or useful; superfluous.
+
+单选|Choose: "I want to know ___ she is coming."
+which,that,what,whether
+whether
+Embedded yes-no question: "whether" (or "if").
+
+单选|"Sanguine" means:
+optimistic; hopeful,very dark,extremely angry,physically small
+optimistic; hopeful
+Sanguine: optimistic or positive, especially in an apparently bad or difficult situation.
+
+单选|"He talks about Paris as if he ___ there many times, but in fact he has never left his hometown."
+has been,had been,is,will go
+had been
+After "as if", the subjunctive expresses something contrary to fact. Because the unreal situation is in the past (he never actually went there), the past perfect "had been" is used. "Has been" would state a real fact, which contradicts the second clause.
+
+单选|"He works hard, ___?" (question tag)
+does he,is he,did he,doesn't he
+doesn't he
+Positive main + auxiliary matches, negative tag: doesn't he.
+
+单选|"Bombastic" describes speech that is:
+brief but full of meaning,unusually polite,high-sounding but empty,extremely quiet
+high-sounding but empty
+Bombastic: high-sounding but with little meaning; inflated.
+
+单选|Choose: "She asked me where ___."
+did I live,I lived,do I live,I live
+I lived
+A reported question uses statement word order (subject before verb), so not "did I live" / "do I live". After the past reporting verb "asked", the tense shifts back: "where I lived".
+
+单选|"Petulant" describes someone who is:
+calm and even-tempered,unusually tall,childishly bad-tempered,very talented
+childishly bad-tempered
+Petulant: childishly sulky or bad-tempered.
+
+单选|"I ___ have gone if you had told me."
+will,had,would,did
+would
+Third conditional main clause: would + have + past participle. The blank takes only the modal — full sentence: "I would have gone."
+
+单选|"He has been ___ ill."
+serious,much serious,seriously,very serious
+seriously
+Adverb form modifies adjective "ill": seriously.
+
+单选|"Insipid" describes something (especially food or writing) that is:
+beautifully decorated,extremely spicy,highly organized,lacking flavor or interest
+lacking flavor or interest
+Insipid: lacking flavor; dull.
+
+单选|Choose: "There's a knock at the door. It ___ be John — he left for Paris this morning."
+mustn't,can't,needn't,may
+can't
+"Can't" expresses a confident negative deduction (it is impossible that…): John is in Paris, so the visitor can't be him. "Mustn't" means prohibition, not negative deduction; "needn't" means no necessity; "may" (possibility) contradicts the evidence.
+
+单选|"Prevaricate" means:
+to write neatly,to walk slowly,to speak or act evasively,to speak loudly in public
+to speak or act evasively
+Prevaricate: speak or act in an evasive way, avoiding the truth or a direct answer.
+
+单选|"The novel, the cover ___ is badly torn, was written by my grandfather."
+which,of which,whose,that
+of which
+The clause means "the cover of the novel", so the pattern is "the cover of which" (equivalent to "whose cover"). "Whose" cannot follow "the cover"; "which" alone leaves out the needed "of"; "that" cannot introduce a non-restrictive clause.
+
+单选|"He said he ___ finished the book."
+has,having,have,had
+had
+Reported speech: present perfect → past perfect. "had finished".
+
+单选|"Assiduous" most nearly means:
+impulsive,occasionally interested,arrogant,hard-working and careful
+hard-working and careful
+Assiduous: showing great care and perseverance. Near-synonym of diligent; from Latin assiduus (constantly present).
+
+单选|Choose: "Not until I saw him ___ his mistake."
+I realized,I did realize,did I realize,have I realized
+did I realize
+Fronted "not until" triggers subject-auxiliary inversion.
+
+单选|"Ostracize" means:
+to exclude from a group,to praise,to elect,to invite into a group
+to exclude from a group
+Ostracize: to exclude from a society or group.
+
+单选|"He ___ working here since 2018."
+is,was,has been,have been
+has been
+Present perfect continuous with "since + point": has been working.
+
+单选|"It has been five years since he ___ the army."
+joined,has joined,had joined,joins
+joined
+In "It has been + time + since ...", the since-clause uses the simple past to mark the starting point: "since he joined the army". The main clause uses the present perfect (or simple present "It is").
+
+单选|"Peruse" most nearly means:
+read carefully,write down,ignore,throw away
+read carefully
+Peruse: read carefully with intention. (It is sometimes used loosely for "look through", but the exam sense is careful reading.)
+
+单选|Choose: "The plan ___ at the meeting right now, so we'll know the result soon."
+is discussed,is being discussed,has discussed,discusses
+is being discussed
+"Right now" signals an action in progress, and "the plan" receives the action, so the present continuous passive is needed: is being + past participle. "Is discussed" is the simple present passive (habitual); C and D are active forms.
+
+单选|"Feasible" means:
+very slow,impossible,delicious,possible to do
+possible to do
+Feasible: possible; practicable.
+
+单选|"Not only the students but also the teacher ___ invited to the party last week."
+were,was,are,is
+was
+With "not only … but also …", the verb agrees with the nearer subject ("the teacher", singular); "last week" requires the past tense, so "was".
+
+单选|"He is looking forward to ___ you."
+meet,meets,meeting,met
+meeting
+"Look forward to + gerund" ("to" is a preposition here).
+
+单选|"Panacea" means:
+a serious illness,a universal remedy,a small country,a Latin term for law
+a universal remedy
+Panacea: a solution or remedy for all difficulties; a cure-all.
+
+单选|Choose the correct: "The teacher made us ___ the text twice."
+reading,to read,read,reads
+read
+Causative "make + object + bare infinitive": made us read. (In the passive the "to" returns: "We were made to read the text twice.")
+
+单选|"Nostalgia" refers to:
+a rare disease,fear of the future,excitement about news,a longing for the past
+a longing for the past
+Nostalgia: sentimental longing for the past (from Greek nostos = homecoming + algos = pain).
+
+单选|"Not only did she pass, but she also ___ top of the class."
+comes,come,came,coming
+came
+Parallel with "did she pass" (past). Simple past: came.
+
+单选|"He suggested that she ___ a lawyer."
+consult,consults,consulting,consulted
+consult
+After "suggest that", English uses the subjunctive: base form "consult".
+
+单选|"Bemused" most nearly means:
+puzzled or bewildered,extremely tired,amused and entertained,very focused
+puzzled or bewildered
+Bemused (correctly): puzzled, confused. Often confused with "amused" — a common misuse.
+
+单选|Choose: "You had ___ leave now if you want to catch the train."
+best,well,good,better
+better
+"Had better + bare infinitive" — a strong advice/warning.
+
+单选|A “lucrative” business is one that
+makes a lot of money,breaks the law,has just been set up,employs very few people
+makes a lot of money
+Lucrative: producing a large profit (e.g., a lucrative contract).
+
+单选|"___ comes to the party first will get a small gift from the host."
+Who,Whoever,Whatever,Anyone
+Whoever
+The blank introduces a subject clause and is also the subject inside it, meaning "anyone who": "Whoever comes ... will get ...". "Whatever" refers to things, not people; "Anyone" would need a relative pronoun ("Anyone who comes ..."); "Who" is not used in modern English with the meaning "whoever".
+
+单选|"Neither of the two answers ___ correct."
+is,are,were,have been
+is
+"Neither" (as subject) is singular → "is".
+
+单选|"Cognizant" means:
+aware， knowing,sleeping,colorful,dangerous
+aware， knowing
+Cognizant of X = aware of X.
+
+单选|Choose: "He is far ___ his brother."
+richer than,more rich than,richer as,much richer
+richer than
+Comparative + than. "Rich" is short: richer than.
+
+单选|"Verisimilitude" is:
+the appearance of truth,obvious falsehood,extreme exaggeration,silent agreement
+the appearance of truth
+Verisimilitude: the quality of seeming true or realistic (esp. in fiction).
+
+单选|"The ground is wet all over this morning. It ___ heavily last night."
+must rain,must have rained,can't have rained,should have rained
+must have rained
+"Must have done" expresses a confident inference about the past based on present evidence (the wet ground). "Must rain" refers to the present or future; "can't have rained" contradicts the evidence; "should have rained" means it was expected to rain but did not.
+
+单选|"___ in the countryside, he knows a lot about farming."
+To bring up,Having brought up,Bringing up,Brought up
+Brought up
+"He" was brought up (passive) in the countryside, so the past participle "Brought up" is needed to show a passive, completed action. The -ing forms would mean he brought someone else up.
+
+单选|"When I finally got to the café, Lucy was annoyed because she ___ for me for an hour."
+has been waiting,waits,would wait,had been waiting
+had been waiting
+The waiting began before a past moment ("got to the café") and continued up to it, with a duration ("for an hour"), so the past perfect continuous "had been waiting" is used. "Has been waiting" would need a present reference point.
+
+单选|"This is the first time I ___ Beijing."
+visit,have visited,visited,had visited
+have visited
+The pattern "This is the first time (that) …" takes the present perfect. ("It was the first time …" would take the past perfect.)
+
+单选|"It was in this small village ___ the famous writer grew up."
+that,which,where,when
+that
+This is an emphatic (cleft) sentence: It was + emphasized part + that + rest. Removing "It was … that" leaves a complete sentence: "The famous writer grew up in this small village." "Where" is wrong because the preposition "in" is already there.
+
+单选|"The reason ___ he gave for being late was that his car had broken down."
+that,because,what,why
+that
+In the relative clause "he gave ___", the verb "gave" lacks an object, so a relative pronoun (that/which) is required. "Why" works only when the clause is complete, as in "the reason why he was late".
+
+单选|"___ is known to all, the Great Wall is a symbol of China."
+As,That,What,It
+As
+"As is known to all" is a non-restrictive relative clause referring to the whole main clause, and it can come first. "What is known to all" would need to be the subject of a following verb, and "It"/"That" would create two clauses with no connector.
+
+单选|"Hardly ___ the station when the train pulled out."
+did we reach,we reached,we had reached,had we reached
+had we reached
+"Hardly … when" means "as soon as". The first action uses the past perfect, and because the negative adverb "Hardly" opens the sentence, the subject and auxiliary are inverted: "Hardly had we reached …".
+
+单选|"The number of cars in the city ___ increasing rapidly."
+is,were,have been,are
+is
+"The number of …" (the total) takes a singular verb, so "is". Compare "A number of cars are …", which means "many cars" and takes a plural verb.
+
+单选|"So fast ___ that nobody could catch him."
+he ran,did he run,ran he,he did run
+did he run
+When "so + adjective/adverb" is placed at the front of the sentence, partial inversion follows: auxiliary + subject + main verb, i.e. "So fast did he run that …".
+
+单选|"Would you mind ___ the window? It's cold in here."
+closing,to close,close,closed
+closing
+"Mind" is followed by a gerund (-ing form): "Would you mind closing …?"
+
+单选|"The film was so ___ that many people fell asleep."
+bored,boring,boredom,bore
+boring
+-ing adjectives describe what causes a feeling (a boring film); -ed adjectives describe how a person feels (bored people). The film causes boredom, so "boring".
+
+单选|"I'd rather you ___ tomorrow than today."
+had come,come,will come,came
+came
+"Would rather + clause" uses the subjunctive: the simple past for present or future meaning, so "came". The past perfect would refer to the past.
+
+单选|"Take an umbrella with you ___ it rains later this afternoon."
+unless,so that,in case,until
+in case
+"In case" (= because it might) introduces a precaution: take an umbrella because it may rain. "Unless" (= if not) reverses the logic, "so that" would mean you want it to rain, and "until" expresses time, not precaution.
+
+单选|"She has made great progress, ___ surprises her teachers."
+it,which,what,that
+which
+A non-restrictive relative clause referring to the whole previous clause uses "which". "That" cannot introduce a non-restrictive clause after a comma, and "it" would create a comma splice.
+
+单选|"The book is well worth ___ again."
+read,being read,to read,reading
+reading
+"Be worth + doing": the active gerund carries passive meaning ("worth reading" = worth being read).
+
+单选|"Don't leave the water ___ while you brush your teeth."
+running,ran,to run,run
+running
+"Leave + object + -ing" means to let something continue in a state. The water keeps running, so "leave the water running".
+
+单选|"Students should be encouraged to ___ their own ideas in class."
+put forward,put out,put up with,put off
+put forward
+"Put forward" = to propose or suggest an idea. "Put off" = postpone; "put out" = extinguish; "put up with" = tolerate.
+
+单选|"We have ___ milk. Could you buy some on your way home?"
+run into,run over,run out of,run after
+run out of
+"Run out of" = to have no more of something left. "Run into" = meet by chance; "run over" = knock down with a vehicle; "run after" = chase.
+
+单选|"He ___ his success to hard work and a bit of luck."
+distributes,devotes,attributes,contributes
+attributes
+"Attribute X to Y" = say that X is caused by Y. "Contribute" means give or help to cause, "distribute" means hand out, and "devote" means dedicate time or energy, none of which fit "his success to hard work".
+
+单选|"___ from the top of the tower, the city looks beautiful."
+To see,Seeing,Having seen,Seen
+Seen
+The subject of the main clause, "the city", is seen (passive), so the past participle "Seen" is used. "Seeing" would mean the city itself is doing the looking.
+
+单选|"There is no doubt ___ he will pass the exam."
+that,what,whether,if
+that
+"There is no doubt that …" uses "that" for an appositive clause after a negative expression of doubt. "Whether" is used after positive doubt, e.g. "There is some doubt whether …".
+
+单选|"She was about to leave ___ the phone rang."
+until,while,as,when
+when
+"Be about to do … when …" is a fixed pattern: someone was just going to do something at the moment something else suddenly happened.
+
+单选|"He talked about the people and things ___ he remembered from the village."
+who,that,which,whom
+that
+When the antecedent includes both people and things ("the people and things"), the relative pronoun must be "that".
+
+单选|"Tom, together with his classmates, ___ planting trees on the hill now."
+were,are,is,have been
+is
+With "X, together with Y", the verb agrees with X ("Tom"), which is singular. "Now" requires the present continuous, so "is".
+
+单选|"You ___ take an umbrella. The forecast says it will be sunny all day."
+mustn't,can't,needn't,couldn't
+needn't
+"Needn't" = it is not necessary. "Mustn't" expresses prohibition, which does not fit a sunny forecast.
+
+单选|"He ___ have seen me in the library yesterday; I was in Shanghai then."
+shouldn't,mustn't,needn't,can't
+can't
+"Can't have done" expresses a confident negative deduction about the past: it is impossible that he saw me. "Mustn't have done" is not used for deduction.
+
+单选|"Before he came to this school, he ___ in a factory for five years."
+has worked,will work,had worked,works
+had worked
+The working happened before another past action ("came"), so the past perfect "had worked" is used.
+
+单选|"I will call you as soon as I ___ in London."
+arrive,will arrive,would arrive,arrived
+arrive
+In adverbial clauses of time introduced by "as soon as", "when" or "before", the simple present is used for future meaning.
+
+单选|"The bridge ___ now will be completed next year."
+built,to build,being built,building
+being built
+The bridge is being built at the moment (passive and in progress), so "being built" is used. "Built" would mean already finished, which contradicts "will be completed".
+
+单选|"It is said that the hospital ___ in 1950."
+has founded,was founded,is founded,founded
+was founded
+A hospital is founded by people (passive), and 1950 is a specific past time, so the simple past passive "was founded".
+
+单选|"Her careful ___ to detail makes her an excellent editor."
+tension,intention,attention,attraction
+attention
+"Attention to detail" is a fixed collocation meaning careful notice of small things.
+
+单选|"After hours of talks, the two sides finally reached an ___."
+agreement,announcement,argument,achievement
+agreement
+"Reach an agreement" is the natural collocation. "Argument" (a disagreement) contradicts "finally" after talks.
+
+单选|"This is the house ___ I lived ten years ago."
+what,where,which,that
+where
+In "I lived ___", "lived" is intransitive and needs a place adverbial, so the relative adverb "where" (= in which) is used.
+
+单选|"This is the house ___ I visited last week."
+which,in which,when,where
+which
+"Visited" is transitive and lacks an object, so the relative pronoun "which" (or that) is needed. "Where" or "in which" would leave "visited" without an object.
+
+单选|"___ he said at the meeting surprised everyone."
+What,It,Which,That
+What
+The blank introduces a subject clause and also acts as the object of "said". "What" (= the thing that) does both jobs. "That" cannot be the object inside the clause.
+
+单选|"Only by working hard ___ succeed."
+we can,we will,we do,can we
+can we
+When "only + adverbial" begins a sentence, partial inversion is needed: modal + subject + verb, i.e. "can we succeed".
+
+单选|"Each of the boys ___ a bike of his own."
+have,are having,has,were having
+has
+"Each of + plural noun" as subject takes a singular verb. "Has" here means "owns", a state verb that is not used in the continuous.
+
+单选|"If I ___ you, I would accept the offer."
+will be,were,am,had been
+were
+This is a second conditional (unreal present): if + past subjunctive, would + verb. "Were" is used for all persons in formal English.
+
+单选|"If he had taken my advice, he ___ in trouble now."
+isn't,wouldn't have been,won't be,wouldn't be
+wouldn't be
+This is a mixed conditional: the if-clause is about the past ("had taken"), but "now" shows the result is in the present, so "would (not) + verb".
+
+单选|"No sooner had I got home ___ it began to rain."
+than,when,as,then
+than
+"No sooner … than" is a fixed pair meaning "as soon as". Compare "Hardly … when".
+
+单选|"The more you practise, ___ you will become."
+more skilled,the most skilled,the skilled,the more skilled
+the more skilled
+"The + comparative …, the + comparative …" expresses proportional change, so "the more skilled".
+
+单选|"He left in ___ a hurry that he forgot his keys."
+very,such,too,so
+such
+"Such + a/an + (adjective) + noun + that". "A hurry" is a noun phrase, so "such" is used. "So" goes before adjectives or adverbs.
+
+单选|"It's raining cats and dogs." means:
+The rain has just stopped.,Animals are falling from the sky.,It's raining very heavily.,It's raining lightly.
+It's raining very heavily.
+"Raining cats and dogs" is an idiom for very heavy rain.
+
+单选|"The math test was a piece of cake." Here "a piece of cake" means:
+very enjoyable to eat,very difficult,very easy,very long
+very easy
+"A piece of cake" is an idiom meaning something very easy to do.
+
+单选|"She is considering ___ abroad next year."
+to study,studying,studied,study
+studying
+"Consider" (= think about) is followed by a gerund: "consider doing".
+
+单选|"He pretended ___ me when I passed by."
+didn't see,to not seeing,not to see,not seeing
+not to see
+"Pretend" is followed by an infinitive, and the negative form is "pretend not to do".
+
+单选|"It took me two hours ___ the report."
+finish,finishing,to finish,finished
+to finish
+The pattern is "It takes/took + someone + time + to do something".
+
+单选|"The new policy will ___ more than 10,000 families in the area."
+gain,earn,profit,benefit
+benefit
+"Benefit" can be transitive: "benefit someone" = be good for someone. "Profit" in this sense needs "from" (profit from), and "gain" and "earn" do not take people as objects in this way.
+
+单选|"Mary is very good at Chinese. ___, she won first prize in the national speech contest last month."
+Instead,However,Otherwise,In fact
+In fact
+The second sentence adds stronger support to the first, so "In fact" is used. "However" shows contrast, "Otherwise" shows a condition, and "Instead" shows replacement.
+
+单选|"___ hard the task is, we must finish it on time."
+Whatever,No matter what,Although,No matter how
+No matter how
+An adjective ("hard") follows the blank, so "No matter how (= however) + adjective" is required. "What" and "whatever" cannot directly modify an adjective, and "Although hard the task is" is not English word order.
