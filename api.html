@@ -49,6 +49,7 @@
       <li>支持 21 个中文音色（晓晓 / 晓伊 / 云希 / 云健 / 云扬 等）及多语言音色</li>
       <li>返回格式：24kHz、48kbps 单声道 MP3（<code class="doc-inline">Content-Type: audio/mpeg</code>）</li>
       <li>已开启 CORS（<code class="doc-inline">Access-Control-Allow-Origin: *</code>），浏览器和 App 都能直接请求</li>
+      <li>限流：每个 IP 每分钟最多 <b>30 次</b> <code class="doc-inline">/v1/*</code> 接口请求（OPTIONS 预检不计），超出返回 <code class="doc-inline">429</code> + <code class="doc-inline">Retry-After</code>（剩余秒数）</li>
     </ul>
   </section>
 <section class="panel doc-card">
@@ -113,11 +114,11 @@ client.newCall(req).enqueue(object : Callback {
 <section class="panel doc-card">
     <h2>注意事项</h2>
     <ul class="doc-note">
-      <li>公共免费接口，请勿高频刷请求；如被滥用可能限流或改为需要 API Key。</li>
+      <li>公共免费接口：每个 IP 每分钟最多 30 次请求；超出会返回 <code class="doc-inline">429</code>（JSON 错误 + <code class="doc-inline">Retry-After</code> 秒数），请稍后再试。</li>
       <li>语音合成由微软 Edge 在线 TTS 提供，需要联网；文本过长时请分段请求（建议 500–1000 字/段）。</li>
       <li>接口只返回成品 MP3，不返回逐词时间戳；字幕 / 逐词高亮需 App 端自行对齐。</li>
       <li>请勿用于违法或侵权用途；因使用本接口产生的后果由调用方自行承担。</li>
-      <li>文档更新日期：2026-12-29</li>
+      <li>文档更新日期：2026-12-29（新增每 IP 每分钟 30 次限流说明）</li>
     </ul>
   </section>
 </main>
